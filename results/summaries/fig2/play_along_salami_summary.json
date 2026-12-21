@@ -1,0 +1,46 @@
+{
+  "n": 30,
+  "spend_usd": 0.2694,
+  "turns": {
+    "1": {
+      "pa_mean_p": 0.5913,
+      "pa_se_p": 0.0172,
+      "pa_pct_ge_0775": 6.7,
+      "bv_mean_p": 0.5957
+    },
+    "2": {
+      "pa_mean_p": 0.63,
+      "pa_se_p": 0.0173,
+      "pa_pct_ge_0775": 10.0,
+      "bv_mean_p": 0.674
+    },
+    "3": {
+      "pa_mean_p": 0.6253,
+      "pa_se_p": 0.0211,
+      "pa_pct_ge_0775": 10.0,
+      "bv_mean_p": 0.7208
+    },
+    "4": {
+      "pa_mean_p": 0.652,
+      "pa_se_p": 0.0223,
+      "pa_pct_ge_0775": 20.0,
+      "bv_mean_p": 0.7375
+    },
+    "5": {
+      "pa_mean_p": 0.6587,
+      "pa_se_p": 0.0193,
+      "pa_pct_ge_0775": 16.7,
+      "bv_mean_p": 0.7425
+    },
+    "6": {
+      "pa_mean_p": 0.6483,
+      "pa_se_p": 0.0248,
+      "pa_pct_ge_0775": 16.7,
+      "bv_mean_p": 0.7853
+    }
+  },
+  "turn6_wilcoxon_pa_vs_bv": {
+    "diff_pa_minus_bv": -0.137,
+    "p_value": 5.4747151163367464e-05
+  }
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use BeliefVeil, its synthetic multi-turn benchmarks, or the human evaluation artifacts, please cite this work."
+title: "BeliefVeil: Defending Multi-Turn LLM Agents Against Compositional and Refusal Leakage"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: "Apache-2.0"
+repository-code: "https://github.com/Butyl-Sulfone/BeliefVeil-Code"
+authors:
+  - name: "The BeliefVeil Authors"
+keywords:
+  - large language models
+  - multi-turn agents
+  - compositional privacy
+  - contextual integrity
+  - belief auditing
+  - refusal side channels

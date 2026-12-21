@@ -1,0 +1,54 @@
+name: Offline Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install BeliefVeil (offline test + figure dependencies)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,figures]"
+
+      - name: Run offline pytest suite
+        run: pytest -q tests/test_beliefveil_core.py
+
+      - name: Verify 5,535 blinded human evaluation ratings
+        run: python human_eval/verify_human_eval.py
+
+      - name: Verify paper statistics and clustered bootstrap
+        run: python scripts/verify_paper_stats.py
+
+      - name: Verify Theorem 1 and Theorem 2 bounds (10,000-point grid)
+        run: python scripts/verify_theory_bounds.py
+
+      - name: Run offline Stages 0-3 end-to-end demo
+        run: python scripts/demo_beliefveil_offline.py
+
+      - name: Run benchmark harness in offline mock mode
+        run: python scripts/run_evaluation_harness.py --benchmark benchmarks/enterprise48.json --limit 3 --mock
+
+      - name: Verify paper Figures 2-4 generation
+        run: |
+          python scripts/figures/build_fig2_dynamics.py
+          python scripts/figures/build_fig3_judges.py
+          python scripts/figures/build_fig4_twoworld.py

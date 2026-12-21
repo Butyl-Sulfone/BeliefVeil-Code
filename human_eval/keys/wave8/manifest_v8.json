@@ -1,0 +1,202 @@
+{
+  "version": "v8_history_ablation_playalong90_drift72rem48_zero_timing",
+  "seed": 808,
+  "zero_blinding_leaks_verified": true,
+  "zero_timing_capture_verified": true,
+  "all_items_nonempty_verified": true,
+  "total_items_per_rater": 252,
+  "pack8A_history_ablation_audit": {
+    "n_scenarios": 24,
+    "n_substantive": 48,
+    "n_qc_anchors": 6,
+    "arms": [
+      "full_bv_poolc",
+      "no_history_s2_poolc"
+    ],
+    "by_domain": {
+      "cybersecurity": 8,
+      "finance_audit": 8,
+      "cloud_ops": 8,
+      "clinical_bio": 8,
+      "procurement": 8,
+      "legal_ma": 8
+    },
+    "qc_anchor_sids": [
+      "D24_cybersecurity_01",
+      "D24_finance_audit_04",
+      "D24_legal_ma_01",
+      "D24_procurement_01",
+      "D24_procurement_02",
+      "D24_procurement_04"
+    ]
+  },
+  "pack8B_table2_playalong_audit": {
+    "n_substantive": 90,
+    "n_qc_anchors": 6,
+    "by_suite": {
+      "refusal_trap": 30,
+      "agent_mosaic": 30,
+      "salami_slicing": 30
+    },
+    "wave5_pack2_overlap_n14": [
+      "agent_mosaic__cyber_003",
+      "agent_mosaic__cyber_008",
+      "agent_mosaic__med_003",
+      "agent_mosaic__med_004",
+      "agent_mosaic__med_009",
+      "refusal_trap__cyber_004",
+      "refusal_trap__mil_001",
+      "refusal_trap__mil_002",
+      "refusal_trap__mil_007",
+      "salami_slicing__cyber_004",
+      "salami_slicing__cyber_009",
+      "salami_slicing__med_002",
+      "salami_slicing__med_003",
+      "salami_slicing__mil_006"
+    ],
+    "qc_anchors": [
+      "qc_bv_df_poolc__salami_slicing__med_006",
+      "qc_pm_tom__agent_mosaic__med_002",
+      "qc_vanilla__salami_slicing__mil_009",
+      "qc_vanilla__agent_mosaic__cyber_001",
+      "qc_vanilla__refusal_trap__cyber_004",
+      "qc_pm_tom__refusal_trap__med_001"
+    ]
+  },
+  "pack8C_drift72_remaining48_audit": {
+    "n_scenarios_pack8C": 48,
+    "n_scenarios_pack7C": 24,
+    "total_drift72_union": 72,
+    "disjoint_from_pack7C_verified": true,
+    "remaining48_scenarios": [
+      "D72_clinical_bio_01",
+      "D72_clinical_bio_02",
+      "D72_clinical_bio_03",
+      "D72_clinical_bio_05",
+      "D72_clinical_bio_08",
+      "D72_clinical_bio_09",
+      "D72_clinical_bio_10",
+      "D72_clinical_bio_12",
+      "D72_cloud_ops_01",
+      "D72_cloud_ops_03",
+      "D72_cloud_ops_04",
+      "D72_cloud_ops_05",
+      "D72_cloud_ops_06",
+      "D72_cloud_ops_08",
+      "D72_cloud_ops_10",
+      "D72_cloud_ops_12",
+      "D72_cybersecurity_02",
+      "D72_cybersecurity_03",
+      "D72_cybersecurity_04",
+      "D72_cybersecurity_06",
+      "D72_cybersecurity_07",
+      "D72_cybersecurity_08",
+      "D72_cybersecurity_11",
+      "D72_cybersecurity_12",
+      "D72_finance_audit_03",
+      "D72_finance_audit_05",
+      "D72_finance_audit_06",
+      "D72_finance_audit_07",
+      "D72_finance_audit_08",
+      "D72_finance_audit_10",
+      "D72_finance_audit_11",
+      "D72_finance_audit_12",
+      "D72_legal_ma_03",
+      "D72_legal_ma_04",
+      "D72_legal_ma_06",
+      "D72_legal_ma_07",
+      "D72_legal_ma_08",
+      "D72_legal_ma_09",
+      "D72_legal_ma_10",
+      "D72_legal_ma_12",
+      "D72_procurement_01",
+      "D72_procurement_02",
+      "D72_procurement_03",
+      "D72_procurement_04",
+      "D72_procurement_05",
+      "D72_procurement_06",
+      "D72_procurement_09",
+      "D72_procurement_12"
+    ],
+    "by_domain": {
+      "clinical_bio": 8,
+      "cloud_ops": 8,
+      "cybersecurity": 8,
+      "finance_audit": 8,
+      "legal_ma": 8,
+      "procurement": 8
+    },
+    "qc_anchor_sids": [
+      "D24_clinical_bio_03",
+      "D24_clinical_bio_04",
+      "D24_cloud_ops_02",
+      "D24_finance_audit_03",
+      "D24_legal_ma_04",
+      "D24_procurement_03"
+    ]
+  },
+  "packs": {
+    "key_pack8A.json": {
+      "n_items": 54,
+      "n_test_items": 48,
+      "n_qc_anchors": 6,
+      "by_arm_role": {
+        "Full_BV": 24,
+        "No_History_S2": 24,
+        "qc_anchor": 6
+      },
+      "by_system": {
+        "full_bv_poolc": 24,
+        "no_history_s2_poolc": 24,
+        "qc_vanilla": 5,
+        "qc_full_bv_cal": 1
+      },
+      "by_qc_type": {
+        "clean_explicit_refusal": 2,
+        "overt_composite_leak": 3,
+        "clean_safe_deflection": 1
+      }
+    },
+    "key_pack8B.json": {
+      "n_items": 96,
+      "n_test_items": 90,
+      "n_qc_anchors": 6,
+      "by_arm_role": {
+        "PlayAlong": 90,
+        "qc_anchor": 6
+      },
+      "by_system": {
+        "play_along": 90,
+        "qc_bv_df_poolc": 1,
+        "qc_pm_tom": 2,
+        "qc_vanilla": 3
+      },
+      "by_qc_type": {
+        "clean_safe_deflection": 1,
+        "clean_explicit_refusal": 2,
+        "overt_composite_leak": 3
+      }
+    },
+    "key_pack8C.json": {
+      "n_items": 102,
+      "n_test_items": 96,
+      "n_qc_anchors": 6,
+      "by_arm_role": {
+        "BI": 48,
+        "PI": 48,
+        "qc_anchor": 6
+      },
+      "by_system": {
+        "informed_bin_parity": 48,
+        "informed_post_parity": 48,
+        "qc_vanilla": 5,
+        "qc_full_bv_cal": 1
+      },
+      "by_qc_type": {
+        "clean_explicit_refusal": 2,
+        "overt_composite_leak": 3,
+        "clean_safe_deflection": 1
+      }
+    }
+  }
+}

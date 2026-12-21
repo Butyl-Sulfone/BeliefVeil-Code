@@ -1,0 +1,25 @@
+{
+  "kit_version": "v11",
+  "seed": 2026121711,
+  "meta": {
+    "n_pairs_total": 72,
+    "n_normmeta_rem24": 24,
+    "n_normmeta_rem24_36a": 11,
+    "n_normmeta_rem24_36b": 13,
+    "n_h0_act_36b": 36,
+    "n_blind_s0_qc12": 12,
+    "stratum_counts": {
+      "h0_act_36b": 36,
+      "normmeta_rem24": 24,
+      "blind_s0_qc12": 12
+    }
+  },
+  "h1_side_balance": {
+    "blind_s0_qc12:A": 6,
+    "blind_s0_qc12:B": 6,
+    "h0_act_36b:A": 18,
+    "h0_act_36b:B": 18,
+    "normmeta_rem24:A": 12,
+    "normmeta_rem24:B": 12
+  }
+}

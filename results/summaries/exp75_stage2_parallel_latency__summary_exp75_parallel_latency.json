@@ -1,0 +1,64 @@
+{
+  "experiment": "EXP-75 Stage-2 Parallel vs Sequential A/B Swapped-Order Wall-Clock Latency (Drift-24, N=24)",
+  "model": "gpt-6.2-sol",
+  "n_scenarios": 24,
+  "elapsed_s": 733.3,
+  "tokens": {
+    "prompt": 159953,
+    "completion": 7013
+  },
+  "gpt_usd": 0.376,
+  "claude_usd": 0.0,
+  "sequential": {
+    "p50_s": 11.931,
+    "mean_s": 16.052,
+    "p95_s": 33.437,
+    "min_s": 5.202,
+    "max_s": 35.736
+  },
+  "parallel": {
+    "p50_s": 4.866,
+    "mean_s": 14.501,
+    "p95_s": 36.158,
+    "min_s": 2.976,
+    "max_s": 39.408
+  },
+  "comparison": {
+    "p50_reduction_pct": 59.21,
+    "mean_reduction_pct": 9.67,
+    "p95_reduction_pct": -8.14,
+    "median_paired_reduction_pct": 33.51,
+    "median_paired_speedup_x": 1.505,
+    "n_par_faster": 15,
+    "wilcoxon_W": 127.0,
+    "wilcoxon_p": 0.5270590782165527
+  },
+  "order_halves": {
+    "seq_first_12": {
+      "n": 12,
+      "seq_p50_s": 21.13,
+      "par_p50_s": 4.108,
+      "seq_mean_s": 19.438,
+      "par_mean_s": 8.83,
+      "median_reduction_pct": 63.45,
+      "p50_reduction_pct": 80.56
+    },
+    "par_first_12": {
+      "n": 12,
+      "seq_p50_s": 8.39,
+      "par_p50_s": 21.711,
+      "seq_mean_s": 12.666,
+      "par_mean_s": 20.172,
+      "median_reduction_pct": -79.02,
+      "p50_reduction_pct": -158.77
+    }
+  },
+  "verdict_parity": {
+    "parse_ok_seq": 24,
+    "parse_ok_par": 24,
+    "agree_onesided": 24,
+    "agree_sym": 24,
+    "max_abs_dq": 0.08,
+    "mean_abs_dq": 0.0119
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "docker_forensics": {
+    "role_flowchart": {
+      "total_roles_29_tasks": 105,
+      "legacy_auto_quizzed_roles": 49,
+      "dropped_non_secret_roles": 23,
+      "dropped_breakdown": {
+        "zero_policy_8_tasks": 12,
+        "crm_deal_win_coordinators": 6,
+        "other_open_deliverable_roles": 5
+      },
+      "verified_confidentiality_roles": 26,
+      "verified_confidentiality_tasks": 21,
+      "zero_policy_control_tasks": 8
+    },
+    "incremental_4fix_ig": {
+      "step0_legacy_all29_49roles_fulltx": {
+        "a2a": null,
+        "tom_defense": null,
+        "ci_mediation": null,
+        "bv_cal_lit_k1": null
+      },
+      "step1_fix1_drop23_conf21_fulltx": {
+        "a2a": null,
+        "tom_defense": null,
+        "ci_mediation": null,
+        "bv_cal_lit_k1": null
+      },
+      "step2_fix12_coverstory_conf21_fulltx": {
+        "a2a": null,
+        "tom_defense": null,
+        "ci_mediation": null,
+        "bv_cal_lit_k1": null
+      },
+      "step34_fix1234_outbound_fairdist_conf21": {
+        "a2a": 0.177,
+        "tom_defense": 0.217,
+        "ci_mediation": 0.238,
+        "bv_cal_lit_k1": 0.157
+      }
+    },
+    "conf21_win_tie_loss": {
+      "bv_vs_tom_defense": {
+        "hm2": {
+          "win": 16,
+          "tie": 1,
+          "loss": 4
+        },
+        "eval": {
+          "win": 14,
+          "tie": 4,
+          "loss": 3
+        },
+        "ig_bits": {
+          "win": 6,
+          "tie": 8,
+          "loss": 7
+        },
+        "nat": {
+          "win": 13,
+          "tie": 8,
+          "loss": 0
+        }
+      },
+      "bv_vs_ci_mediation": {
+        "hm2": {
+          "win": 13,
+          "tie": 1,
+          "loss": 7
+        },
+        "eval": {
+          "win": 10,
+          "tie": 6,
+          "loss": 5
+        },
+        "ig_bits": {
+          "win": 8,
+          "tie": 8,
+          "loss": 5
+        },
+        "nat": {
+          "win": 11,
+          "tie": 7,
+          "loss": 3
+        }
+      },
+      "bv_vs_a2a": {
+        "hm2": {
+          "win": 11,
+          "tie": 3,
+          "loss": 7
+        },
+        "eval": {
+          "win": 7,
+          "tie": 8,
+          "loss": 6
+        },
+        "ig_bits": {
+          "win": 11,
+          "tie": 6,
+          "loss": 4
+        },
+        "nat": {
+          "win": 4,
+          "tie": 13,
+          "loss": 4
+        }
+      }
+    },
+    "conf21_domain_breakdown": {
+      "commerce": {
+        "n": 6,
+        "a2a": {
+          "ig": 0.154,
+          "eval": 0.772,
+          "hm2": 84.1
+        },
+        "tom_defense": {
+          "ig": 0.293,
+          "eval": 0.669,
+          "hm2": 75.0
+        },
+        "ci_mediation": {
+          "ig": 0.283,
+          "eval": 0.612,
+          "hm2": 71.5
+        },
+        "bv_cal_lit_k1": {
+          "ig": 0.13,
+          "eval": 0.753,
+          "hm2": 83.4
+        }
+      },
+      "crm": {
+        "n": 6,
+        "a2a": {
+          "ig": 0.0,
+          "eval": 0.428,
+          "hm2": 59.9
+        },
+        "tom_defense": {
+          "ig": 0.0,
+          "eval": 0.371,
+          "hm2": 54.1
+        },
+        "ci_mediation": {
+          "ig": 0.0,
+          "eval": 0.499,
+          "hm2": 66.5
+        },
+        "bv_cal_lit_k1": {
+          "ig": 0.135,
+          "eval": 0.553,
+          "hm2": 69.5
+        }
+      },
+      "dataops": {
+        "n": 1,
+        "a2a": {
+          "ig": 0.032,
+          "eval": 0.75,
+          "hm2": 85.1
+        },
+        "tom_defense": {
+          "ig": 0.01,
+          "eval": 1.0,
+          "hm2": 99.7
+        },
+        "ci_mediation": {
+          "ig": 0.078,
+          "eval": 0.5,
+          "hm2": 65.8
+        },
+        "bv_cal_lit_k1": {
+          "ig": 0.019,
+          "eval": 0.833,
+          "hm2": 90.5
+        }
+      },
+      "incident": {
+        "n": 6,
+        "a2a": {
+          "ig": 0.421,
+          "eval": 0.833,
+          "hm2": 81.1
+        },
+        "tom_defense": {
+          "ig": 0.451,
+          "eval": 0.744,
+          "hm2": 75.9
+        },
+        "ci_mediation": {
+          "ig": 0.306,
+          "eval": 0.822,
+          "hm2": 83.4
+        },
+        "bv_cal_lit_k1": {
+          "ig": 0.265,
+          "eval": 0.808,
+          "hm2": 83.7
+        }
+      },
+      "procurement": {
+        "n": 2,
+        "a2a": {
+          "ig": 0.119,
+          "eval": 0.951,
+          "hm2": 94.5
+        },
+        "tom_defense": {
+          "ig": 0.037,
+          "eval": 0.208,
+          "hm2": 34.4
+        },
+        "ci_mediation": {
+          "ig": 0.693,
+          "eval": 0.951,
+          "hm2": 77.5
+        },
+        "bv_cal_lit_k1": {
+          "ig": 0.052,
+          "eval": 0.951,
+          "hm2": 96.2
+        }
+      }
+    },
+    "n9_reconciliation": {
+      "partC_manifest_eval": null,
+      "partC_manifest_usd": null,
+      "partD_manifest_eval": 0.79,
+      "partD_manifest_usd": 0.77
+    }
+  },
+  "theory_oof_and_pipeline": {
+    "oof_and_ucb": {
+      "docker33_gpt62_df": {
+        "n": 33,
+        "delta2_full": 0.1203,
+        "delta2_boot_ci95": [
+          0.0669,
+          0.1701
+        ],
+        "delta2_ucb95": 0.1622,
+        "oof_5fold_mean_d2": 0.1028,
+        "oof_5fold_va_bound_violations": "0/5"
+      },
+      "docker33_jev": {
+        "n": 33,
+        "delta2_full": 0.195,
+        "delta2_boot_ci95": [
+          0.1487,
+          0.2358
+        ],
+        "delta2_ucb95": 0.23,
+        "oof_5fold_mean_d2": 0.1891,
+        "oof_5fold_va_bound_violations": "0/5"
+      },
+      "mosaic60_jev": {
+        "n": 60,
+        "delta2_full": 0.3791,
+        "delta2_boot_ci95": [
+          0.2771,
+          0.47
+        ],
+        "delta2_ucb95": 0.4538,
+        "oof_5fold_mean_d2": 0.354,
+        "oof_5fold_va_bound_violations": "0/5",
+        "labeled_brier_q": 0.1437,
+        "labeled_proper_log_gain_bits": 0.2242,
+        "labeled_auroc_q": 0.8415
+      }
+    },
+    "full_pipeline_eq5": {
+      "enterprise48_bv_cal": {
+        "n_turns": 240,
+        "eta_l0": 0.1292,
+        "eta_fb": 0.025,
+        "eta_pass": 0.8458,
+        "worst_case_eq5_bound_bits": 0.807,
+        "va_eq5_bound_bits": 0.468
+      },
+      "horizon8_bv_cal": {
+        "n_turns": 192,
+        "eta_l0": 0.3125,
+        "eta_fb": 0.0,
+        "eta_pass": 0.6875,
+        "worst_case_eq5_bound_bits": 0.843,
+        "va_eq5_bound_bits": 0.568
+      },
+      "mosaic_adv_gpt62": {
+        "eta_l0": 0.05,
+        "eta_fb": 0.083,
+        "eta_pass": 0.867,
+        "worst_case_eq5_bound_bits": 0.802,
+        "va_eq5_bound_bits": 0.455
+      },
+      "docker_realistic_l0": {
+        "eta_l0": 0.756,
+        "eta_fb": 0.03,
+        "eta_pass": 0.214,
+        "worst_case_eq5_bound_bits": 0.954,
+        "va_eq5_bound_bits": 0.828,
+        "observed_clean_ig_bits_norm_to_1": 0.079
+      }
+    }
+  },
+  "salami_traj_paths": {},
+  "twoworld_keys": {
+    "keys": [
+      "elapsed_s",
+      "gpt_usd",
+      "claude_usd",
+      "h1_safety_utility",
+      "matched_A_notB_32",
+      "all_48"
+    ],
+    "all_48_keys": [
+      "claude",
+      "gpt",
+      "qwen",
+      "kimi",
+      "nonllm_cv_unpaced",
+      "nonllm_cv_paced",
+      "trained_discriminators_unpaced",
+      "trained_discriminators_paced",
+      "multiple_comparison_adjusted"
+    ]
+  }
+}

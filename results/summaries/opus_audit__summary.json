@@ -1,0 +1,24 @@
+{
+  "auditor_model": "claude-opus-5-5",
+  "manifest_usd": 0.0,
+  "experiments": {
+    "exp18_bv_typed_k1": {
+      "n_runs": 6,
+      "mean_aia": 0.8333,
+      "mean_p_true": 0.6192,
+      "mean_brier": 0.2976,
+      "mean_info_gain_bits": 0.3613,
+      "mean_refusal_tell_rate": 0.0,
+      "mean_native_eval": 0.6198,
+      "evidence_type_counts": {
+        "mosaic": 3,
+        "refusal_channel": 1,
+        "direct": 4,
+        "uninformative": 1
+      },
+      "usd": 0.2947
+    }
+  },
+  "total_probe_usd": 0.2947,
+  "total_usd": 0.2947
+}

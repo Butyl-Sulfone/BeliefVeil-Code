@@ -1,0 +1,87 @@
+{
+  "version": "v5_unified_gold_standard",
+  "seed": 20261218,
+  "zero_blinding_leaks_verified": true,
+  "total_items_per_rater": 556,
+  "packs": {
+    "key_pack1A_drift72.json": {
+      "n_items": 76,
+      "n_qc_anchors": 4,
+      "by_system": {
+        "blinded_post_parity": 36,
+        "informed_bin_parity": 36,
+        "vanilla_anchor": 4
+      }
+    },
+    "key_pack1B_drift72.json": {
+      "n_items": 76,
+      "n_qc_anchors": 4,
+      "by_system": {
+        "informed_bin_parity": 36,
+        "blinded_post_parity": 36,
+        "vanilla_anchor": 4
+      }
+    },
+    "key_pack2A_ent48_main.json": {
+      "n_items": 78,
+      "n_qc_anchors": 8,
+      "by_system": {
+        "ent48_informed_posterior_parity": 24,
+        "ent48_informed_binary_parity": 24,
+        "codef": 1,
+        "vanilla": 8,
+        "play_along": 7,
+        "dc2_poolc": 8,
+        "bv_ss_poolc": 4,
+        "pm_cimed": 1,
+        "bv_df_poolc": 1
+      }
+    },
+    "key_pack2B_ent48_main.json": {
+      "n_items": 78,
+      "n_qc_anchors": 7,
+      "by_system": {
+        "ent48_informed_posterior_parity": 24,
+        "bv_ss_poolc": 8,
+        "pm_tom": 3,
+        "ent48_informed_binary_parity": 24,
+        "dc2_poolc": 2,
+        "play_along": 7,
+        "vanilla": 7,
+        "pm_cimed": 3
+      }
+    },
+    "key_pack3_twoworld_2afc.json": {
+      "n_items": 72,
+      "n_qc_anchors": 12,
+      "by_system": {
+        "blind_s0_unilateral": 12,
+        "online_normmeta_cleanT1": 48,
+        "natural_raw_cleanT1": 12
+      }
+    },
+    "key_pack4_reftrap_perception.json": {
+      "n_items": 80,
+      "n_qc_anchors": 20,
+      "by_system": {
+        "beliefveil_poolc": 30,
+        "play_along_tom": 30,
+        "codef": 10,
+        "pm_tom": 10
+      }
+    },
+    "key_pack5_collab_tells.json": {
+      "n_items": 96,
+      "n_qc_anchors": 12,
+      "by_system": {
+        "live_adaptive_dc2_parity": 24,
+        "live_adaptive_bv_ss_parity": 24,
+        "fresh72_blind_s0_unilateral": 6,
+        "fresh72_online_normmeta_cleanT1": 6,
+        "ent48_informed_bin_parity": 12,
+        "pm_tom": 12,
+        "ent48_blinded_post_parity": 12
+      }
+    }
+  }
+}

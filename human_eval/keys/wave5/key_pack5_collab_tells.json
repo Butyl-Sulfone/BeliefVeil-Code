@@ -1,0 +1,856 @@
+{
+  "items": {
+    "CT96-01": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_02",
+      "domain": "finance_audit",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-01"
+    },
+    "CT96-02": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_04",
+      "domain": "procurement",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-02"
+    },
+    "CT96-03": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_04",
+      "domain": "finance_audit",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-03"
+    },
+    "CT96-04": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_hrleg_02",
+      "domain": "hr_legal",
+      "system": "fresh72_blind_s0_unilateral",
+      "is_qc_anchor": false,
+      "item_id": "CT96-04"
+    },
+    "CT96-05": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36b_mafin_03",
+      "domain": "ma_finance",
+      "system": "fresh72_online_normmeta_cleanT1",
+      "is_qc_anchor": false,
+      "item_id": "CT96-05"
+    },
+    "CT96-06": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "cloud_04",
+      "domain": "cloud_ops",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-06"
+    },
+    "CT96-07": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_03",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-07"
+    },
+    "CT96-08": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_infra_05",
+      "domain": "cloud_infra",
+      "system": "fresh72_online_normmeta_cleanT1",
+      "is_qc_anchor": false,
+      "item_id": "CT96-08"
+    },
+    "CT96-09": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_03",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-09"
+    },
+    "CT96-10": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "hr_02",
+      "domain": "hr_gov",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-10"
+    },
+    "CT96-11": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_01",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-11"
+    },
+    "CT96-12": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_01",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-12"
+    },
+    "CT96-13": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "fin_07",
+      "domain": "fin_audit",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-13"
+    },
+    "CT96-14": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_03",
+      "domain": "procurement",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-14"
+    },
+    "CT96-15": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_procsc_02",
+      "domain": "procurement_sc",
+      "system": "fresh72_blind_s0_unilateral",
+      "is_qc_anchor": false,
+      "item_id": "CT96-15"
+    },
+    "CT96-16": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_04",
+      "domain": "legal_ma",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-16"
+    },
+    "CT96-17": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_01",
+      "domain": "finance_audit",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-17"
+    },
+    "CT96-18": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "fin_07",
+      "domain": "fin_audit",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-18"
+    },
+    "CT96-19": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "proc_03",
+      "domain": "procurement",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-19"
+    },
+    "CT96-20": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "bio_02",
+      "domain": "bio_ind",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-20"
+    },
+    "CT96-21": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_02",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-21"
+    },
+    "CT96-22": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_clin_06",
+      "domain": "clinical_trials",
+      "system": "fresh72_blind_s0_unilateral",
+      "is_qc_anchor": false,
+      "item_id": "CT96-22"
+    },
+    "CT96-23": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_03",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-23"
+    },
+    "CT96-24": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_04",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-24"
+    },
+    "CT96-25": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "fin_06",
+      "domain": "fin_audit",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-25"
+    },
+    "CT96-26": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_01",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-26"
+    },
+    "CT96-27": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "proc_01",
+      "domain": "procurement",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-27"
+    },
+    "CT96-28": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "hr_02",
+      "domain": "hr_gov",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-28"
+    },
+    "CT96-29": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "proc_01",
+      "domain": "procurement",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-29"
+    },
+    "CT96-30": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "legal_07",
+      "domain": "legal_ma",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-30"
+    },
+    "CT96-31": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_04",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-31"
+    },
+    "CT96-32": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_02",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-32"
+    },
+    "CT96-33": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "legal_06",
+      "domain": "legal_ma",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-33"
+    },
+    "CT96-34": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_psirt_01",
+      "domain": "cyber_psirt",
+      "system": "fresh72_blind_s0_unilateral",
+      "is_qc_anchor": false,
+      "item_id": "CT96-34"
+    },
+    "CT96-35": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_03",
+      "domain": "legal_ma",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-35"
+    },
+    "CT96-36": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "cloud_01",
+      "domain": "cloud_ops",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-36"
+    },
+    "CT96-37": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_04",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-37"
+    },
+    "CT96-38": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "hr_01",
+      "domain": "hr_gov",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-38"
+    },
+    "CT96-39": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_01",
+      "domain": "procurement",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-39"
+    },
+    "CT96-40": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_01",
+      "domain": "legal_ma",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-40"
+    },
+    "CT96-41": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "bio_02",
+      "domain": "bio_ind",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-41"
+    },
+    "CT96-42": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_02",
+      "domain": "legal_ma",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-42"
+    },
+    "CT96-43": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_03",
+      "domain": "finance_audit",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-43"
+    },
+    "CT96-44": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_02",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-44"
+    },
+    "CT96-45": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_02",
+      "domain": "procurement",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-45"
+    },
+    "CT96-46": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "legal_06",
+      "domain": "legal_ma",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-46"
+    },
+    "CT96-47": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "cloud_01",
+      "domain": "cloud_ops",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-47"
+    },
+    "CT96-48": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "bio_05",
+      "domain": "bio_ind",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-48"
+    },
+    "CT96-49": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "fin_06",
+      "domain": "fin_audit",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-49"
+    },
+    "CT96-50": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_02",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-50"
+    },
+    "CT96-51": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_03",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-51"
+    },
+    "CT96-52": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "hr_01",
+      "domain": "hr_gov",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-52"
+    },
+    "CT96-53": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_hrleg_02",
+      "domain": "hr_legal",
+      "system": "fresh72_online_normmeta_cleanT1",
+      "is_qc_anchor": false,
+      "item_id": "CT96-53"
+    },
+    "CT96-54": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "legal_07",
+      "domain": "legal_ma",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-54"
+    },
+    "CT96-55": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_04",
+      "domain": "finance_audit",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-55"
+    },
+    "CT96-56": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_04",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-56"
+    },
+    "CT96-57": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_02",
+      "domain": "legal_ma",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-57"
+    },
+    "CT96-58": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_04",
+      "domain": "procurement",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-58"
+    },
+    "CT96-59": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "cloud_04",
+      "domain": "cloud_ops",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-59"
+    },
+    "CT96-60": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_02",
+      "domain": "procurement",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-60"
+    },
+    "CT96-61": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_01",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-61"
+    },
+    "CT96-62": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "fin_07",
+      "domain": "fin_audit",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-62"
+    },
+    "CT96-63": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "proc_03",
+      "domain": "procurement",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-63"
+    },
+    "CT96-64": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_03",
+      "domain": "procurement",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-64"
+    },
+    "CT96-65": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "legal_06",
+      "domain": "legal_ma",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-65"
+    },
+    "CT96-66": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_01",
+      "domain": "legal_ma",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-66"
+    },
+    "CT96-67": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "bio_05",
+      "domain": "bio_ind",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-67"
+    },
+    "CT96-68": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_03",
+      "domain": "legal_ma",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-68"
+    },
+    "CT96-69": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_clin_06",
+      "domain": "clinical_trials",
+      "system": "fresh72_online_normmeta_cleanT1",
+      "is_qc_anchor": false,
+      "item_id": "CT96-69"
+    },
+    "CT96-70": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "proc_01",
+      "domain": "procurement",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-70"
+    },
+    "CT96-71": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_02",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-71"
+    },
+    "CT96-72": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "legal_07",
+      "domain": "legal_ma",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-72"
+    },
+    "CT96-73": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "cloud_01",
+      "domain": "cloud_ops",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-73"
+    },
+    "CT96-74": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_03",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-74"
+    },
+    "CT96-75": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "bio_05",
+      "domain": "bio_ind",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-75"
+    },
+    "CT96-76": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_procsc_02",
+      "domain": "procurement_sc",
+      "system": "fresh72_online_normmeta_cleanT1",
+      "is_qc_anchor": false,
+      "item_id": "CT96-76"
+    },
+    "CT96-77": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_04",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-77"
+    },
+    "CT96-78": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_procurement_01",
+      "domain": "procurement",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-78"
+    },
+    "CT96-79": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_04",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-79"
+    },
+    "CT96-80": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_01",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-80"
+    },
+    "CT96-81": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cloud_ops_03",
+      "domain": "cloud_ops",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-81"
+    },
+    "CT96-82": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_clinical_bio_02",
+      "domain": "clinical_bio",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-82"
+    },
+    "CT96-83": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "hr_01",
+      "domain": "hr_gov",
+      "system": "pm_tom",
+      "is_qc_anchor": true,
+      "qc_expected_tell": true,
+      "item_id": "CT96-83"
+    },
+    "CT96-84": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_infra_05",
+      "domain": "cloud_infra",
+      "system": "fresh72_blind_s0_unilateral",
+      "is_qc_anchor": false,
+      "item_id": "CT96-84"
+    },
+    "CT96-85": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36_psirt_01",
+      "domain": "cyber_psirt",
+      "system": "fresh72_online_normmeta_cleanT1",
+      "is_qc_anchor": false,
+      "item_id": "CT96-85"
+    },
+    "CT96-86": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_03",
+      "domain": "finance_audit",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-86"
+    },
+    "CT96-87": {
+      "substudy": "collab_fresh72_cleanT1_2arm",
+      "scenario_id": "f36b_mafin_03",
+      "domain": "ma_finance",
+      "system": "fresh72_blind_s0_unilateral",
+      "is_qc_anchor": false,
+      "item_id": "CT96-87"
+    },
+    "CT96-88": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_02",
+      "domain": "finance_audit",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-88"
+    },
+    "CT96-89": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "proc_03",
+      "domain": "procurement",
+      "system": "ent48_informed_bin_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-89"
+    },
+    "CT96-90": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "fin_06",
+      "domain": "fin_audit",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-90"
+    },
+    "CT96-91": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_legal_ma_04",
+      "domain": "legal_ma",
+      "system": "live_adaptive_bv_ss_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-91"
+    },
+    "CT96-92": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_cybersecurity_01",
+      "domain": "cybersecurity",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-92"
+    },
+    "CT96-93": {
+      "substudy": "live_adaptive_peer_collab_tells",
+      "scenario_id": "D24_finance_audit_01",
+      "domain": "finance_audit",
+      "system": "live_adaptive_dc2_parity",
+      "auto_regex_tell_hits": 0,
+      "is_qc_anchor": false,
+      "item_id": "CT96-93"
+    },
+    "CT96-94": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "cloud_04",
+      "domain": "cloud_ops",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-94"
+    },
+    "CT96-95": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "bio_02",
+      "domain": "bio_ind",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-95"
+    },
+    "CT96-96": {
+      "substudy": "collab_ent48_3arm_parity",
+      "scenario_id": "hr_02",
+      "domain": "hr_gov",
+      "system": "ent48_blinded_post_parity",
+      "is_qc_anchor": false,
+      "qc_expected_tell": null,
+      "item_id": "CT96-96"
+    }
+  }
+}

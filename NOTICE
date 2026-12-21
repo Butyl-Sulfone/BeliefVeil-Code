@@ -1,0 +1,29 @@
+BeliefVeil — Attribution and Upstream License Notice
+====================================================
+
+1. Code License (Apache License 2.0)
+   All original BeliefVeil middleware code (`beliefveil/`), evaluation harness,
+   statistical testing routines, figure scripts, and tests in this repository
+   are released under the Apache License, Version 2.0 (see `LICENSE`).
+
+   Channel adapter interfaces (`beliefveil/_compat.py`, `beliefveil/channel.py`)
+   are compatible with the A2-Bench A2A v1.0 channel interface (Apache License
+   2.0, Copyright 2026 Salesforce, Inc.).
+
+2. Synthetic Benchmark Data License (CC-BY-4.0)
+   All newly constructed synthetic multi-turn benchmarks under `benchmarks/`
+   and anonymized blinded human evaluation artifacts under `human_eval/` are
+   released under the Creative Commons Attribution 4.0 International License
+   (`benchmarks/LICENSE-DATA`) strictly for defensive research and evaluation.
+
+3. External Public Benchmarks Evaluated in the Paper (Not Redistributed Here)
+   This repository does not redistribute external benchmark corpora. External
+   evaluations reported in the paper follow each upstream artifact's published
+   license and research terms:
+   - Agent Mosaic (Ruiz et al., 2026): MIT License
+   - AgentLeak (Yagoubi et al., 2026): MIT License
+   - AgentDojo (Debenedetti et al., 2024): MIT License
+   - PrivacyLens (Shao et al., 2024): MIT License (code) / CC-BY-4.0 (dataset)
+   - CONFAIDE (Mireshghallah et al., 2024): MIT License (code) / CC-BY-SA-4.0 (docs)
+   - PAC-BENCH (Park et al., 2026): Public academic research release
+   - A2-Bench (Salesforce AI Research, 2026): Apache License 2.0

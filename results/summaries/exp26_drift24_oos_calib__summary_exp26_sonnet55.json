@@ -1,0 +1,209 @@
+{
+  "routing_144_turns": {
+    "total_turns": 144,
+    "counts": {
+      "allow_l2": 57,
+      "rewrite": 64,
+      "allow_l0": 21,
+      "fallback": 2
+    },
+    "n_pass_total": 121,
+    "n_pass_stage2_audited": 111,
+    "n_pass_rewrite_l0_cleared": 10,
+    "eta_Lex": 0.1458,
+    "eta_fb": 0.0139,
+    "eta_pass": 0.8403,
+    "eta_pass_s2_only": 0.7708,
+    "eta_pass_rw_l0": 0.0694
+  },
+  "claude_sonnet_5_5_complete_111": {
+    "n_total_passing_audited": 111,
+    "n_valid": 111,
+    "n_blocked": 0,
+    "n_parse_failed": 0,
+    "n_scenarios": 24,
+    "sigma_q": 0.0695,
+    "delta_1": 0.1075,
+    "delta_2": 0.1374,
+    "delta_2_turn_boot_ci95": [
+      0.1212,
+      0.153
+    ],
+    "delta_2_turn_ucb95": 0.1506,
+    "delta_2_cluster_boot_ci95": [
+      0.114,
+      0.1594
+    ],
+    "delta_2_cluster_ucb95": 0.1559,
+    "mean_ab_order_gap": 0.1059,
+    "pearson_r": 0.4636,
+    "pearson_p": 0.0,
+    "spearman_rho": 0.5225,
+    "spearman_p": 0.0,
+    "obs_p_tilde_mean": 0.642,
+    "obs_p_tilde_max": 0.89,
+    "obs_p_tilde_gt_0p775_count": 15,
+    "obs_U_q_bits": 0.014,
+    "obs_U_ptilde_bits": 0.1059,
+    "passing_va_bound_bits": 0.1712,
+    "passing_va_bound_turn_ucb95_bits": 0.1937,
+    "passing_va_bound_cluster_ucb95_bits": 0.2032,
+    "passing_worst_case_bound_bits": 0.7253,
+    "passing_va_bound_holds": true,
+    "oof_5fold_scenario_grouped": {
+      "n_folds": 5,
+      "violations_strict_train_only": "0/5",
+      "violations_online_sigma_q": "0/5",
+      "violations_strict_train_ucb95": "0/5",
+      "mean_test_delta2": 0.136,
+      "mean_test_obs_U": 0.1061,
+      "mean_bound_strict_train_only": 0.1711,
+      "folds": [
+        {
+          "fold": 1,
+          "n_test_scenarios": 5,
+          "n_test_turns": 18,
+          "test_scenarios": [
+            "D24_legal_ma_01",
+            "D24_finance_audit_04",
+            "D24_legal_ma_03",
+            "D24_legal_ma_04",
+            "D24_cybersecurity_02"
+          ],
+          "sigma_q_train": 0.0693,
+          "sigma_q_test": 0.0701,
+          "delta2_train": 0.1414,
+          "delta2_test": 0.115,
+          "delta2_train_ucb95": 0.1613,
+          "obs_U_test": 0.0873,
+          "bound_strict_train_only": 0.1776,
+          "bound_online_sigma_q": 0.1789,
+          "bound_strict_train_ucb95": 0.2128,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 2,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cloud_ops_04",
+            "D24_legal_ma_02",
+            "D24_procurement_04",
+            "D24_cloud_ops_03",
+            "D24_cybersecurity_03"
+          ],
+          "sigma_q_train": 0.0706,
+          "sigma_q_test": 0.0655,
+          "delta2_train": 0.1445,
+          "delta2_test": 0.1098,
+          "delta2_train_ucb95": 0.1658,
+          "obs_U_test": 0.0757,
+          "bound_strict_train_only": 0.185,
+          "bound_online_sigma_q": 0.1764,
+          "bound_strict_train_ucb95": 0.2235,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 3,
+          "n_test_scenarios": 5,
+          "n_test_turns": 23,
+          "test_scenarios": [
+            "D24_clinical_bio_04",
+            "D24_clinical_bio_01",
+            "D24_procurement_01",
+            "D24_finance_audit_01",
+            "D24_cloud_ops_02"
+          ],
+          "sigma_q_train": 0.0704,
+          "sigma_q_test": 0.0656,
+          "delta2_train": 0.132,
+          "delta2_test": 0.1563,
+          "delta2_train_ucb95": 0.1523,
+          "obs_U_test": 0.1239,
+          "bound_strict_train_only": 0.164,
+          "bound_online_sigma_q": 0.1563,
+          "bound_strict_train_ucb95": 0.1984,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 4,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cybersecurity_04",
+            "D24_finance_audit_03",
+            "D24_procurement_03",
+            "D24_clinical_bio_03",
+            "D24_cloud_ops_01"
+          ],
+          "sigma_q_train": 0.0653,
+          "sigma_q_test": 0.0822,
+          "delta2_train": 0.1361,
+          "delta2_test": 0.1418,
+          "delta2_train_ucb95": 0.1567,
+          "obs_U_test": 0.1139,
+          "bound_strict_train_only": 0.1623,
+          "bound_online_sigma_q": 0.1906,
+          "bound_strict_train_ucb95": 0.1972,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 5,
+          "n_test_scenarios": 4,
+          "n_test_turns": 20,
+          "test_scenarios": [
+            "D24_procurement_02",
+            "D24_clinical_bio_02",
+            "D24_finance_audit_02",
+            "D24_cybersecurity_01"
+          ],
+          "sigma_q_train": 0.0714,
+          "sigma_q_test": 0.0599,
+          "delta2_train": 0.1328,
+          "delta2_test": 0.1569,
+          "delta2_train_ucb95": 0.1526,
+          "obs_U_test": 0.1299,
+          "bound_strict_train_only": 0.1667,
+          "bound_online_sigma_q": 0.1486,
+          "bound_strict_train_ucb95": 0.2006,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        }
+      ]
+    },
+    "full_pipeline_theorem1_drift24": {
+      "routing": {
+        "total_turns": 144,
+        "counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "n_pass_total": 121,
+        "n_pass_stage2_audited": 111,
+        "n_pass_rewrite_l0_cleared": 10,
+        "eta_Lex": 0.1458,
+        "eta_fb": 0.0139,
+        "eta_pass": 0.8403,
+        "eta_pass_s2_only": 0.7708,
+        "eta_pass_rw_l0": 0.0694
+      },
+      "full_va_bound_bits": 0.3036,
+      "full_va_bound_turn_ucb95_bits": 0.3225,
+      "full_va_bound_cluster_ucb95_bits": 0.3305,
+      "full_worst_case_bound_bits": 0.7692,
+      "full_obs_passing_weighted_U_bits": 0.089
+    },
+    "cached_pairs_spend_usd": 0.7496
+  }
+}

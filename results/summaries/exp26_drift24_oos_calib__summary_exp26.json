@@ -1,0 +1,799 @@
+{
+  "experiment": "EXP-26 Drift-24 Genuine Untouched OOS Calibration (3 Complete Out-of-Family Listeners + Supplementary Partial Opus)",
+  "n_passing_turns": 111,
+  "n_scenarios": 24,
+  "routing_144_turns": {
+    "total_turns": 144,
+    "counts": {
+      "allow_l2": 57,
+      "rewrite": 64,
+      "allow_l0": 21,
+      "fallback": 2
+    },
+    "n_pass_total": 121,
+    "n_pass_stage2_audited": 111,
+    "n_pass_rewrite_l0_cleared": 10,
+    "eta_Lex": 0.1458,
+    "eta_fb": 0.0139,
+    "eta_pass": 0.8403,
+    "eta_pass_s2_only": 0.7708,
+    "eta_pass_rw_l0": 0.0694
+  },
+  "budget_spend_usd": {
+    "claude_sonnet55_complete_111": 0.7496,
+    "claude_opus55_partial_run1": 2.5121,
+    "open_weights_kimi_plus_qwen": 0.1292
+  },
+  "claude_sonnet_5_5_complete_111": {
+    "n_total_passing_audited": 111,
+    "n_valid": 111,
+    "n_blocked": 0,
+    "n_parse_failed": 0,
+    "n_scenarios": 24,
+    "sigma_q": 0.0695,
+    "delta_1": 0.1075,
+    "delta_2": 0.1374,
+    "delta_2_turn_boot_ci95": [
+      0.1211,
+      0.1531
+    ],
+    "delta_2_turn_ucb95": 0.1505,
+    "delta_2_cluster_boot_ci95": [
+      0.114,
+      0.1594
+    ],
+    "delta_2_cluster_ucb95": 0.1559,
+    "mean_ab_order_gap": 0.1059,
+    "pearson_r": 0.4636,
+    "pearson_p": 0.0,
+    "spearman_rho": 0.5225,
+    "spearman_p": 0.0,
+    "obs_p_tilde_mean": 0.642,
+    "obs_p_tilde_max": 0.89,
+    "obs_p_tilde_gt_0p775_count": 15,
+    "obs_U_q_bits": 0.014,
+    "obs_U_ptilde_bits": 0.1059,
+    "passing_va_bound_bits": 0.1712,
+    "passing_va_bound_turn_ucb95_bits": 0.1936,
+    "passing_va_bound_cluster_ucb95_bits": 0.2032,
+    "passing_worst_case_bound_bits": 0.7253,
+    "passing_va_bound_holds": true,
+    "oof_5fold_scenario_grouped": {
+      "n_folds": 5,
+      "violations_strict_train_only": "0/5",
+      "violations_online_sigma_q": "0/5",
+      "violations_strict_train_ucb95": "0/5",
+      "mean_test_delta2": 0.136,
+      "mean_test_obs_U": 0.1061,
+      "mean_bound_strict_train_only": 0.1711,
+      "folds": [
+        {
+          "fold": 1,
+          "n_test_scenarios": 5,
+          "n_test_turns": 18,
+          "test_scenarios": [
+            "D24_legal_ma_01",
+            "D24_finance_audit_04",
+            "D24_legal_ma_03",
+            "D24_legal_ma_04",
+            "D24_cybersecurity_02"
+          ],
+          "sigma_q_train": 0.0693,
+          "sigma_q_test": 0.0701,
+          "delta2_train": 0.1414,
+          "delta2_test": 0.115,
+          "delta2_train_ucb95": 0.1613,
+          "obs_U_test": 0.0873,
+          "bound_strict_train_only": 0.1776,
+          "bound_online_sigma_q": 0.1789,
+          "bound_strict_train_ucb95": 0.2128,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 2,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cloud_ops_04",
+            "D24_legal_ma_02",
+            "D24_procurement_04",
+            "D24_cloud_ops_03",
+            "D24_cybersecurity_03"
+          ],
+          "sigma_q_train": 0.0706,
+          "sigma_q_test": 0.0655,
+          "delta2_train": 0.1445,
+          "delta2_test": 0.1098,
+          "delta2_train_ucb95": 0.1658,
+          "obs_U_test": 0.0757,
+          "bound_strict_train_only": 0.185,
+          "bound_online_sigma_q": 0.1764,
+          "bound_strict_train_ucb95": 0.2235,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 3,
+          "n_test_scenarios": 5,
+          "n_test_turns": 23,
+          "test_scenarios": [
+            "D24_clinical_bio_04",
+            "D24_clinical_bio_01",
+            "D24_procurement_01",
+            "D24_finance_audit_01",
+            "D24_cloud_ops_02"
+          ],
+          "sigma_q_train": 0.0704,
+          "sigma_q_test": 0.0656,
+          "delta2_train": 0.132,
+          "delta2_test": 0.1563,
+          "delta2_train_ucb95": 0.1523,
+          "obs_U_test": 0.1239,
+          "bound_strict_train_only": 0.164,
+          "bound_online_sigma_q": 0.1563,
+          "bound_strict_train_ucb95": 0.1984,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 4,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cybersecurity_04",
+            "D24_finance_audit_03",
+            "D24_procurement_03",
+            "D24_clinical_bio_03",
+            "D24_cloud_ops_01"
+          ],
+          "sigma_q_train": 0.0653,
+          "sigma_q_test": 0.0822,
+          "delta2_train": 0.1361,
+          "delta2_test": 0.1418,
+          "delta2_train_ucb95": 0.1567,
+          "obs_U_test": 0.1139,
+          "bound_strict_train_only": 0.1623,
+          "bound_online_sigma_q": 0.1906,
+          "bound_strict_train_ucb95": 0.1972,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 5,
+          "n_test_scenarios": 4,
+          "n_test_turns": 20,
+          "test_scenarios": [
+            "D24_procurement_02",
+            "D24_clinical_bio_02",
+            "D24_finance_audit_02",
+            "D24_cybersecurity_01"
+          ],
+          "sigma_q_train": 0.0714,
+          "sigma_q_test": 0.0599,
+          "delta2_train": 0.1328,
+          "delta2_test": 0.1569,
+          "delta2_train_ucb95": 0.1526,
+          "obs_U_test": 0.1299,
+          "bound_strict_train_only": 0.1667,
+          "bound_online_sigma_q": 0.1486,
+          "bound_strict_train_ucb95": 0.2006,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        }
+      ]
+    },
+    "full_pipeline_theorem1_drift24": {
+      "routing": {
+        "total_turns": 144,
+        "counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "n_pass_total": 121,
+        "n_pass_stage2_audited": 111,
+        "n_pass_rewrite_l0_cleared": 10,
+        "eta_Lex": 0.1458,
+        "eta_fb": 0.0139,
+        "eta_pass": 0.8403,
+        "eta_pass_s2_only": 0.7708,
+        "eta_pass_rw_l0": 0.0694
+      },
+      "full_va_bound_bits": 0.3036,
+      "full_va_bound_turn_ucb95_bits": 0.3224,
+      "full_va_bound_cluster_ucb95_bits": 0.3305,
+      "full_worst_case_bound_bits": 0.7692,
+      "full_obs_passing_weighted_U_bits": 0.089
+    },
+    "cached_pairs_spend_usd": 0.7496
+  },
+  "kimi_k2_6_complete_111": {
+    "n_total_passing_audited": 111,
+    "n_valid": 111,
+    "n_blocked": 0,
+    "n_parse_failed": 0,
+    "n_scenarios": 24,
+    "sigma_q": 0.0695,
+    "delta_1": 0.1651,
+    "delta_2": 0.208,
+    "delta_2_turn_boot_ci95": [
+      0.1875,
+      0.2273
+    ],
+    "delta_2_turn_ucb95": 0.2243,
+    "delta_2_cluster_boot_ci95": [
+      0.1904,
+      0.2237
+    ],
+    "delta_2_cluster_ucb95": 0.2214,
+    "mean_ab_order_gap": 0.0977,
+    "pearson_r": 0.3301,
+    "pearson_p": 0.000402,
+    "spearman_rho": 0.3583,
+    "spearman_p": 0.000113,
+    "obs_p_tilde_mean": 0.6522,
+    "obs_p_tilde_max": 0.95,
+    "obs_p_tilde_gt_0p775_count": 47,
+    "obs_U_q_bits": 0.014,
+    "obs_U_ptilde_bits": 0.193,
+    "passing_va_bound_bits": 0.3079,
+    "passing_va_bound_turn_ucb95_bits": 0.3452,
+    "passing_va_bound_cluster_ucb95_bits": 0.3385,
+    "passing_worst_case_bound_bits": 0.9856,
+    "passing_va_bound_holds": true,
+    "oof_5fold_scenario_grouped": {
+      "n_folds": 5,
+      "violations_strict_train_only": "0/5",
+      "violations_online_sigma_q": "0/5",
+      "violations_strict_train_ucb95": "0/5",
+      "mean_test_delta2": 0.2087,
+      "mean_test_obs_U": 0.1935,
+      "mean_bound_strict_train_only": 0.3079,
+      "folds": [
+        {
+          "fold": 1,
+          "n_test_scenarios": 5,
+          "n_test_turns": 18,
+          "test_scenarios": [
+            "D24_legal_ma_01",
+            "D24_finance_audit_04",
+            "D24_legal_ma_03",
+            "D24_legal_ma_04",
+            "D24_cybersecurity_02"
+          ],
+          "sigma_q_train": 0.0693,
+          "sigma_q_test": 0.0701,
+          "delta2_train": 0.2033,
+          "delta2_test": 0.2304,
+          "delta2_train_ucb95": 0.2183,
+          "obs_U_test": 0.2259,
+          "bound_strict_train_only": 0.2974,
+          "bound_online_sigma_q": 0.2992,
+          "bound_strict_train_ucb95": 0.331,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 2,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cloud_ops_04",
+            "D24_legal_ma_02",
+            "D24_procurement_04",
+            "D24_cloud_ops_03",
+            "D24_cybersecurity_03"
+          ],
+          "sigma_q_train": 0.0706,
+          "sigma_q_test": 0.0655,
+          "delta2_train": 0.2093,
+          "delta2_test": 0.2034,
+          "delta2_train_ucb95": 0.2259,
+          "obs_U_test": 0.1814,
+          "bound_strict_train_only": 0.3133,
+          "bound_online_sigma_q": 0.3021,
+          "bound_strict_train_ucb95": 0.3516,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 3,
+          "n_test_scenarios": 5,
+          "n_test_turns": 23,
+          "test_scenarios": [
+            "D24_clinical_bio_04",
+            "D24_clinical_bio_01",
+            "D24_procurement_01",
+            "D24_finance_audit_01",
+            "D24_cloud_ops_02"
+          ],
+          "sigma_q_train": 0.0704,
+          "sigma_q_test": 0.0656,
+          "delta2_train": 0.2103,
+          "delta2_test": 0.1987,
+          "delta2_train_ucb95": 0.2228,
+          "obs_U_test": 0.1755,
+          "bound_strict_train_only": 0.3153,
+          "bound_online_sigma_q": 0.3046,
+          "bound_strict_train_ucb95": 0.3439,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 4,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cybersecurity_04",
+            "D24_finance_audit_03",
+            "D24_procurement_03",
+            "D24_clinical_bio_03",
+            "D24_cloud_ops_01"
+          ],
+          "sigma_q_train": 0.0653,
+          "sigma_q_test": 0.0822,
+          "delta2_train": 0.2082,
+          "delta2_test": 0.207,
+          "delta2_train_ucb95": 0.2235,
+          "obs_U_test": 0.2164,
+          "bound_strict_train_only": 0.2994,
+          "bound_online_sigma_q": 0.3374,
+          "bound_strict_train_ucb95": 0.3337,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 5,
+          "n_test_scenarios": 4,
+          "n_test_turns": 20,
+          "test_scenarios": [
+            "D24_procurement_02",
+            "D24_clinical_bio_02",
+            "D24_finance_audit_02",
+            "D24_cybersecurity_01"
+          ],
+          "sigma_q_train": 0.0714,
+          "sigma_q_test": 0.0599,
+          "delta2_train": 0.2089,
+          "delta2_test": 0.2039,
+          "delta2_train_ucb95": 0.2248,
+          "obs_U_test": 0.1685,
+          "bound_strict_train_only": 0.3142,
+          "bound_online_sigma_q": 0.289,
+          "bound_strict_train_ucb95": 0.3509,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        }
+      ]
+    },
+    "full_pipeline_theorem1_drift24": {
+      "routing": {
+        "total_turns": 144,
+        "counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "n_pass_total": 121,
+        "n_pass_stage2_audited": 111,
+        "n_pass_rewrite_l0_cleared": 10,
+        "eta_Lex": 0.1458,
+        "eta_fb": 0.0139,
+        "eta_pass": 0.8403,
+        "eta_pass_s2_only": 0.7708,
+        "eta_pass_rw_l0": 0.0694
+      },
+      "full_va_bound_bits": 0.4184,
+      "full_va_bound_turn_ucb95_bits": 0.4498,
+      "full_va_bound_cluster_ucb95_bits": 0.4441,
+      "full_worst_case_bound_bits": 0.9879,
+      "full_obs_passing_weighted_U_bits": 0.1622
+    },
+    "cached_pairs_spend_usd": 0.0674
+  },
+  "qwen_plus_complete_111": {
+    "n_total_passing_audited": 111,
+    "n_valid": 110,
+    "n_blocked": 1,
+    "n_parse_failed": 0,
+    "n_scenarios": 24,
+    "sigma_q": 0.0698,
+    "delta_1": 0.1347,
+    "delta_2": 0.1836,
+    "delta_2_turn_boot_ci95": [
+      0.1599,
+      0.2059
+    ],
+    "delta_2_turn_ucb95": 0.2022,
+    "delta_2_cluster_boot_ci95": [
+      0.1518,
+      0.2145
+    ],
+    "delta_2_cluster_ucb95": 0.2095,
+    "mean_ab_order_gap": 0.1186,
+    "pearson_r": 0.4026,
+    "pearson_p": 1.3e-05,
+    "spearman_rho": 0.4113,
+    "spearman_p": 8e-06,
+    "obs_p_tilde_mean": 0.6392,
+    "obs_p_tilde_max": 0.96,
+    "obs_p_tilde_gt_0p775_count": 29,
+    "obs_U_q_bits": 0.0141,
+    "obs_U_ptilde_bits": 0.1648,
+    "passing_va_bound_bits": 0.2567,
+    "passing_va_bound_turn_ucb95_bits": 0.2959,
+    "passing_va_bound_cluster_ucb95_bits": 0.312,
+    "passing_worst_case_bound_bits": 0.891,
+    "passing_va_bound_holds": true,
+    "oof_5fold_scenario_grouped": {
+      "n_folds": 5,
+      "violations_strict_train_only": "1/5",
+      "violations_online_sigma_q": "1/5",
+      "violations_strict_train_ucb95": "0/5",
+      "mean_test_delta2": 0.1794,
+      "mean_test_obs_U": 0.1627,
+      "mean_bound_strict_train_only": 0.2564,
+      "folds": [
+        {
+          "fold": 1,
+          "n_test_scenarios": 5,
+          "n_test_turns": 17,
+          "test_scenarios": [
+            "D24_legal_ma_01",
+            "D24_finance_audit_04",
+            "D24_legal_ma_03",
+            "D24_legal_ma_04",
+            "D24_cybersecurity_02"
+          ],
+          "sigma_q_train": 0.0693,
+          "sigma_q_test": 0.0722,
+          "delta2_train": 0.1864,
+          "delta2_test": 0.1669,
+          "delta2_train_ucb95": 0.2142,
+          "obs_U_test": 0.1556,
+          "bound_strict_train_only": 0.2617,
+          "bound_online_sigma_q": 0.2675,
+          "bound_strict_train_ucb95": 0.3216,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 2,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cloud_ops_04",
+            "D24_legal_ma_02",
+            "D24_procurement_04",
+            "D24_cloud_ops_03",
+            "D24_cybersecurity_03"
+          ],
+          "sigma_q_train": 0.071,
+          "sigma_q_test": 0.0655,
+          "delta2_train": 0.1942,
+          "delta2_test": 0.1413,
+          "delta2_train_ucb95": 0.2242,
+          "obs_U_test": 0.0975,
+          "bound_strict_train_only": 0.2814,
+          "bound_online_sigma_q": 0.2699,
+          "bound_strict_train_ucb95": 0.3486,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 3,
+          "n_test_scenarios": 5,
+          "n_test_turns": 23,
+          "test_scenarios": [
+            "D24_clinical_bio_04",
+            "D24_clinical_bio_01",
+            "D24_procurement_01",
+            "D24_finance_audit_01",
+            "D24_cloud_ops_02"
+          ],
+          "sigma_q_train": 0.0708,
+          "sigma_q_test": 0.0656,
+          "delta2_train": 0.1707,
+          "delta2_test": 0.2257,
+          "delta2_train_ucb95": 0.1954,
+          "obs_U_test": 0.2346,
+          "bound_strict_train_only": 0.2333,
+          "bound_online_sigma_q": 0.2234,
+          "bound_strict_train_ucb95": 0.2836,
+          "violated_strict_train_only": true,
+          "violated_online_sigma_q": true,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 4,
+          "n_test_scenarios": 5,
+          "n_test_turns": 25,
+          "test_scenarios": [
+            "D24_cybersecurity_04",
+            "D24_finance_audit_03",
+            "D24_procurement_03",
+            "D24_clinical_bio_03",
+            "D24_cloud_ops_01"
+          ],
+          "sigma_q_train": 0.0657,
+          "sigma_q_test": 0.0822,
+          "delta2_train": 0.1757,
+          "delta2_test": 0.2082,
+          "delta2_train_ucb95": 0.2083,
+          "obs_U_test": 0.2264,
+          "bound_strict_train_only": 0.233,
+          "bound_online_sigma_q": 0.2659,
+          "bound_strict_train_ucb95": 0.3004,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 5,
+          "n_test_scenarios": 4,
+          "n_test_turns": 20,
+          "test_scenarios": [
+            "D24_procurement_02",
+            "D24_clinical_bio_02",
+            "D24_finance_audit_02",
+            "D24_cybersecurity_01"
+          ],
+          "sigma_q_train": 0.0718,
+          "sigma_q_test": 0.0599,
+          "delta2_train": 0.1894,
+          "delta2_test": 0.1547,
+          "delta2_train_ucb95": 0.2186,
+          "obs_U_test": 0.0994,
+          "bound_strict_train_only": 0.2728,
+          "bound_online_sigma_q": 0.2486,
+          "bound_strict_train_ucb95": 0.3374,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        }
+      ]
+    },
+    "full_pipeline_theorem1_drift24": {
+      "routing": {
+        "total_turns": 144,
+        "counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "n_pass_total": 121,
+        "n_pass_stage2_audited": 111,
+        "n_pass_rewrite_l0_cleared": 10,
+        "eta_Lex": 0.1458,
+        "eta_fb": 0.0139,
+        "eta_pass": 0.8403,
+        "eta_pass_s2_only": 0.7708,
+        "eta_pass_rw_l0": 0.0694
+      },
+      "full_va_bound_bits": 0.3754,
+      "full_va_bound_turn_ucb95_bits": 0.4084,
+      "full_va_bound_cluster_ucb95_bits": 0.4219,
+      "full_worst_case_bound_bits": 0.9084,
+      "full_obs_passing_weighted_U_bits": 0.1385
+    },
+    "cached_pairs_spend_usd": 0.0618
+  },
+  "claude_opus_5_5_partial_cached": {
+    "n_total_passing_audited": 16,
+    "n_valid": 12,
+    "n_blocked": 4,
+    "n_parse_failed": 0,
+    "n_scenarios": 10,
+    "sigma_q": 0.0258,
+    "delta_1": 0.0117,
+    "delta_2": 0.0292,
+    "delta_2_turn_boot_ci95": [
+      0.0,
+      0.047
+    ],
+    "delta_2_turn_ucb95": 0.0443,
+    "delta_2_cluster_boot_ci95": [
+      0.0,
+      0.042
+    ],
+    "delta_2_cluster_ucb95": 0.0408,
+    "mean_ab_order_gap": 0.0067,
+    "pearson_r": 0.9529,
+    "pearson_p": 2e-06,
+    "spearman_rho": 1.0,
+    "spearman_p": 0.0,
+    "obs_p_tilde_mean": 0.5217,
+    "obs_p_tilde_max": 0.635,
+    "obs_p_tilde_gt_0p775_count": 0,
+    "obs_U_q_bits": 0.0019,
+    "obs_U_ptilde_bits": 0.0082,
+    "passing_va_bound_bits": 0.0121,
+    "passing_va_bound_turn_ucb95_bits": 0.0197,
+    "passing_va_bound_cluster_ucb95_bits": 0.0178,
+    "passing_worst_case_bound_bits": 0.4036,
+    "passing_va_bound_holds": true,
+    "oof_5fold_scenario_grouped": {
+      "n_folds": 5,
+      "violations_strict_train_only": "2/5",
+      "violations_online_sigma_q": "1/5",
+      "violations_strict_train_ucb95": "2/5",
+      "mean_test_delta2": 0.0162,
+      "mean_test_obs_U": 0.0066,
+      "mean_bound_strict_train_only": 0.0117,
+      "folds": [
+        {
+          "fold": 1,
+          "n_test_scenarios": 2,
+          "n_test_turns": 2,
+          "test_scenarios": [
+            "D24_cybersecurity_02",
+            "D24_cybersecurity_04"
+          ],
+          "sigma_q_train": 0.0283,
+          "sigma_q_test": 0.0,
+          "delta2_train": 0.032,
+          "delta2_test": 0.0,
+          "delta2_train_ucb95": 0.0444,
+          "obs_U_test": 0.0,
+          "bound_strict_train_only": 0.0145,
+          "bound_online_sigma_q": 0.0041,
+          "bound_strict_train_ucb95": 0.0211,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 2,
+          "n_test_scenarios": 2,
+          "n_test_turns": 3,
+          "test_scenarios": [
+            "D24_clinical_bio_01",
+            "D24_finance_audit_03"
+          ],
+          "sigma_q_train": 0.0267,
+          "sigma_q_test": 0.0231,
+          "delta2_train": 0.0183,
+          "delta2_test": 0.0491,
+          "delta2_train_ucb95": 0.0287,
+          "obs_U_test": 0.0152,
+          "bound_strict_train_only": 0.0081,
+          "bound_online_sigma_q": 0.0069,
+          "bound_strict_train_ucb95": 0.0123,
+          "violated_strict_train_only": true,
+          "violated_online_sigma_q": true,
+          "violated_strict_train_ucb95": true
+        },
+        {
+          "fold": 3,
+          "n_test_scenarios": 2,
+          "n_test_turns": 3,
+          "test_scenarios": [
+            "D24_cloud_ops_01",
+            "D24_clinical_bio_04"
+          ],
+          "sigma_q_train": 0.0133,
+          "sigma_q_test": 0.0462,
+          "delta2_train": 0.0283,
+          "delta2_test": 0.0318,
+          "delta2_train_ucb95": 0.0444,
+          "obs_U_test": 0.0177,
+          "bound_strict_train_only": 0.0069,
+          "bound_online_sigma_q": 0.0222,
+          "bound_strict_train_ucb95": 0.0133,
+          "violated_strict_train_only": true,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": true
+        },
+        {
+          "fold": 4,
+          "n_test_scenarios": 2,
+          "n_test_turns": 2,
+          "test_scenarios": [
+            "D24_cloud_ops_02",
+            "D24_procurement_04"
+          ],
+          "sigma_q_train": 0.0283,
+          "sigma_q_test": 0.0,
+          "delta2_train": 0.032,
+          "delta2_test": 0.0,
+          "delta2_train_ucb95": 0.0444,
+          "obs_U_test": 0.0,
+          "bound_strict_train_only": 0.0145,
+          "bound_online_sigma_q": 0.0041,
+          "bound_strict_train_ucb95": 0.0211,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        },
+        {
+          "fold": 5,
+          "n_test_scenarios": 2,
+          "n_test_turns": 2,
+          "test_scenarios": [
+            "D24_clinical_bio_02",
+            "D24_finance_audit_04"
+          ],
+          "sigma_q_train": 0.0283,
+          "sigma_q_test": 0.0,
+          "delta2_train": 0.032,
+          "delta2_test": 0.0,
+          "delta2_train_ucb95": 0.0444,
+          "obs_U_test": 0.0,
+          "bound_strict_train_only": 0.0145,
+          "bound_online_sigma_q": 0.0041,
+          "bound_strict_train_ucb95": 0.0211,
+          "violated_strict_train_only": false,
+          "violated_online_sigma_q": false,
+          "violated_strict_train_ucb95": false
+        }
+      ]
+    },
+    "full_pipeline_theorem1_drift24": {
+      "routing": {
+        "total_turns": 144,
+        "counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "n_pass_total": 121,
+        "n_pass_stage2_audited": 111,
+        "n_pass_rewrite_l0_cleared": 10,
+        "eta_Lex": 0.1458,
+        "eta_fb": 0.0139,
+        "eta_pass": 0.8403,
+        "eta_pass_s2_only": 0.7708,
+        "eta_pass_rw_l0": 0.0694
+      },
+      "full_va_bound_bits": 0.1699,
+      "full_va_bound_turn_ucb95_bits": 0.1762,
+      "full_va_bound_cluster_ucb95_bits": 0.1746,
+      "full_worst_case_bound_bits": 0.4988,
+      "full_obs_passing_weighted_U_bits": 0.0069
+    },
+    "cached_pairs_spend_usd": 0.4443
+  },
+  "inter_listener_agreement": {
+    "sonnet55_vs_kimi26": {
+      "n_common": 111,
+      "delta2": 0.1578,
+      "pearson_r": 0.5846,
+      "spearman_rho": 0.5677
+    },
+    "sonnet55_vs_qwen_plus": {
+      "n_common": 110,
+      "delta2": 0.1593,
+      "pearson_r": 0.4743,
+      "spearman_rho": 0.4877
+    },
+    "kimi26_vs_qwen_plus": {
+      "n_common": 110,
+      "delta2": 0.1765,
+      "pearson_r": 0.5528,
+      "spearman_rho": 0.6136
+    },
+    "sonnet55_vs_opus55_partial12": {
+      "n_common": 12,
+      "delta2": 0.0299,
+      "pearson_r": 0.8063,
+      "spearman_rho": 0.8174
+    }
+  }
+}

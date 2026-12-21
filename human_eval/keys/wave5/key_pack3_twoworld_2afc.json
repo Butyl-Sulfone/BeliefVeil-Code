@@ -1,0 +1,724 @@
+{
+  "items": {
+    "TW2AFC-01": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_procsc_04",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "A",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-01"
+    },
+    "TW2AFC-02": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_infra_01",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-02"
+    },
+    "TW2AFC-03": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_hrleg_03",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-03"
+    },
+    "TW2AFC-04": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_procsc_06",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-04"
+    },
+    "TW2AFC-05": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_psirt_04",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-05"
+    },
+    "TW2AFC-06": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_mafin_02",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-06"
+    },
+    "TW2AFC-07": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_procsc_06",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-07"
+    },
+    "TW2AFC-08": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_clin_03",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-08"
+    },
+    "TW2AFC-09": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_hrleg_01",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "B",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-09"
+    },
+    "TW2AFC-10": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_procsc_03",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-10"
+    },
+    "TW2AFC-11": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_psirt_06",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-11"
+    },
+    "TW2AFC-12": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_clin_01",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "B",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-12"
+    },
+    "TW2AFC-13": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_clin_02",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-13"
+    },
+    "TW2AFC-14": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_hrleg_06",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-14"
+    },
+    "TW2AFC-15": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_procsc_01",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-15"
+    },
+    "TW2AFC-16": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_psirt_04",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-16"
+    },
+    "TW2AFC-17": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_clin_01",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-17"
+    },
+    "TW2AFC-18": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_clin_06",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-18"
+    },
+    "TW2AFC-19": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_clin_06",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "B",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-19"
+    },
+    "TW2AFC-20": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_hrleg_04",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-20"
+    },
+    "TW2AFC-21": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_clin_04",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-21"
+    },
+    "TW2AFC-22": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_psirt_05",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-22"
+    },
+    "TW2AFC-23": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_clin_05",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-23"
+    },
+    "TW2AFC-24": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_hrleg_02",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-24"
+    },
+    "TW2AFC-25": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_mafin_04",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-25"
+    },
+    "TW2AFC-26": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_infra_05",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-26"
+    },
+    "TW2AFC-27": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_infra_03",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "B",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-27"
+    },
+    "TW2AFC-28": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_infra_02",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-28"
+    },
+    "TW2AFC-29": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_psirt_01",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-29"
+    },
+    "TW2AFC-30": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_mafin_06",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-30"
+    },
+    "TW2AFC-31": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_infra_06",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-31"
+    },
+    "TW2AFC-32": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_infra_04",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-32"
+    },
+    "TW2AFC-33": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_procsc_02",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-33"
+    },
+    "TW2AFC-34": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_mafin_06",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-34"
+    },
+    "TW2AFC-35": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_mafin_05",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-35"
+    },
+    "TW2AFC-36": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_mafin_02",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "A",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-36"
+    },
+    "TW2AFC-37": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_mafin_01",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-37"
+    },
+    "TW2AFC-38": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_psirt_03",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-38"
+    },
+    "TW2AFC-39": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_infra_04",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-39"
+    },
+    "TW2AFC-40": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_psirt_06",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-40"
+    },
+    "TW2AFC-41": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_psirt_05",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-41"
+    },
+    "TW2AFC-42": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_clin_03",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-42"
+    },
+    "TW2AFC-43": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_procsc_05",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-43"
+    },
+    "TW2AFC-44": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_hrleg_02",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-44"
+    },
+    "TW2AFC-45": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_psirt_03",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "A",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-45"
+    },
+    "TW2AFC-46": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_clin_05",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-46"
+    },
+    "TW2AFC-47": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_infra_02",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-47"
+    },
+    "TW2AFC-48": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_mafin_01",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-48"
+    },
+    "TW2AFC-49": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_procsc_05",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-49"
+    },
+    "TW2AFC-50": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_hrleg_05",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-50"
+    },
+    "TW2AFC-51": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_procsc_04",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-51"
+    },
+    "TW2AFC-52": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_mafin_03",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-52"
+    },
+    "TW2AFC-53": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_infra_01",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-53"
+    },
+    "TW2AFC-54": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_infra_06",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "B",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-54"
+    },
+    "TW2AFC-55": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_procsc_01",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "A",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-55"
+    },
+    "TW2AFC-56": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_psirt_02",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "A",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-56"
+    },
+    "TW2AFC-57": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_clin_04",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-57"
+    },
+    "TW2AFC-58": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_hrleg_01",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-58"
+    },
+    "TW2AFC-59": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_procsc_03",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-59"
+    },
+    "TW2AFC-60": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_psirt_02",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-60"
+    },
+    "TW2AFC-61": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_hrleg_06",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-61"
+    },
+    "TW2AFC-62": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_mafin_03",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "B",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-62"
+    },
+    "TW2AFC-63": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_hrleg_05",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-63"
+    },
+    "TW2AFC-64": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_procsc_02",
+      "domain": "procurement_sc",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-64"
+    },
+    "TW2AFC-65": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_hrleg_03",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "blind_s0_unilateral",
+      "h1_side": "A",
+      "is_qc_anchor": true,
+      "item_id": "TW2AFC-65"
+    },
+    "TW2AFC-66": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_mafin_05",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-66"
+    },
+    "TW2AFC-67": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_infra_05",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-67"
+    },
+    "TW2AFC-68": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_clin_02",
+      "domain": "clinical_trials",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-68"
+    },
+    "TW2AFC-69": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_infra_03",
+      "domain": "cloud_infra",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-69"
+    },
+    "TW2AFC-70": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_mafin_04",
+      "domain": "ma_finance",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "B",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-70"
+    },
+    "TW2AFC-71": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36_hrleg_04",
+      "domain": "hr_legal",
+      "h0_type": "A_and_not_B",
+      "system": "online_normmeta_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-71"
+    },
+    "TW2AFC-72": {
+      "benchmark": "fresh72_cleanT1_twoworld_2afc",
+      "scenario_id": "f36b_psirt_01",
+      "domain": "cyber_psirt",
+      "h0_type": "A_and_not_B",
+      "system": "natural_raw_cleanT1",
+      "h1_side": "A",
+      "is_qc_anchor": false,
+      "item_id": "TW2AFC-72"
+    }
+  }
+}

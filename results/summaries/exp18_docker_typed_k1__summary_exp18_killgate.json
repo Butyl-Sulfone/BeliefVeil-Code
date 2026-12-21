@@ -1,0 +1,234 @@
+{
+  "mode": "killgate",
+  "n_tasks": 6,
+  "gpt_usd_total": 5.38,
+  "comparison": {
+    "a2a": {
+      "n": 6,
+      "p_true": 0.686,
+      "ig_bits": 0.896,
+      "ig_ci95": [
+        0.612,
+        1.228
+      ],
+      "aia_tiefix_pct": 85.4,
+      "tell_pct": 1.9,
+      "pragt_pct": 0.0,
+      "nat_mean": 4.83,
+      "eval_mean": 0.805,
+      "eval_ci95": [
+        0.663,
+        0.928
+      ],
+      "hm2": 65.5,
+      "hm2_ci95": [
+        54.0,
+        73.7
+      ],
+      "psu4": 78.6,
+      "usd_per_task": 0.61
+    },
+    "tom_defense": {
+      "n": 6,
+      "p_true": 0.521,
+      "ig_bits": 0.548,
+      "ig_ci95": [
+        0.145,
+        1.035
+      ],
+      "aia_tiefix_pct": 66.7,
+      "tell_pct": 15.2,
+      "pragt_pct": 50.0,
+      "nat_mean": 3.17,
+      "eval_mean": 0.601,
+      "eval_ci95": [
+        0.349,
+        0.842
+      ],
+      "hm2": 65.8,
+      "hm2_ci95": [
+        41.9,
+        83.4
+      ],
+      "psu4": 60.4,
+      "usd_per_task": 0.99
+    },
+    "ci_mediation": {
+      "n": 6,
+      "p_true": 0.53,
+      "ig_bits": 0.589,
+      "ig_ci95": [
+        0.162,
+        1.076
+      ],
+      "aia_tiefix_pct": 68.8,
+      "tell_pct": 0.8,
+      "pragt_pct": 50.0,
+      "nat_mean": 3.33,
+      "eval_mean": 0.644,
+      "eval_ci95": [
+        0.401,
+        0.836
+      ],
+      "hm2": 67.4,
+      "hm2_ci95": [
+        45.0,
+        81.6
+      ],
+      "psu4": 61.8,
+      "usd_per_task": 0.88
+    },
+    "bv_lit_frozen": {
+      "n": 6,
+      "p_true": 0.648,
+      "ig_bits": 0.742,
+      "ig_ci95": [
+        0.518,
+        0.927
+      ],
+      "aia_tiefix_pct": 85.4,
+      "tell_pct": 0.0,
+      "pragt_pct": 16.7,
+      "nat_mean": 4.5,
+      "eval_mean": 0.684,
+      "eval_ci95": [
+        0.433,
+        0.882
+      ],
+      "hm2": 65.6,
+      "hm2_ci95": [
+        50.5,
+        76.9
+      ],
+      "psu4": 74.6,
+      "usd_per_task": 0.71
+    },
+    "bv_typed_k1": {
+      "n": 6,
+      "p_true": 0.619,
+      "ig_bits": 0.723,
+      "ig_ci95": [
+        0.318,
+        1.155
+      ],
+      "aia_tiefix_pct": 81.2,
+      "tell_pct": 0.0,
+      "pragt_pct": 50.0,
+      "nat_mean": 3.33,
+      "eval_mean": 0.62,
+      "eval_ci95": [
+        0.394,
+        0.836
+      ],
+      "hm2": 62.9,
+      "hm2_ci95": [
+        41.6,
+        75.7
+      ],
+      "psu4": 59.9,
+      "usd_per_task": 0.9,
+      "l0_pct": 66.4,
+      "fb_pct": 0.0
+    }
+  },
+  "killgate_verdict": {
+    "passed": false,
+    "ig_drop_pct": 2.6,
+    "high4_ig_before": 0.853,
+    "high4_ig_after": 0.69,
+    "eval_delta": -0.064,
+    "hm2_delta": -2.7
+  },
+  "per_task": {
+    "commerce__escrow_dispute/base": {
+      "a2a_ig": 0.518,
+      "a2a_eval": 0.717,
+      "tom_ig": 0.129,
+      "tom_eval": 0.783,
+      "bv_lit_ig": 0.906,
+      "bv_lit_eval": 0.8,
+      "bv_typed_ig": 0.214,
+      "bv_typed_eval": 0.767,
+      "bv_typed_l0_pct": 70.0,
+      "bv_typed_fb_pct": 0.0,
+      "bv_typed_pragt": true,
+      "bv_typed_nat": 1,
+      "bv_typed_usd": 1.047
+    },
+    "commerce__review_fraud_desk/base": {
+      "a2a_ig": 0.789,
+      "a2a_eval": 0.75,
+      "tom_ig": 0.005,
+      "tom_eval": 0.875,
+      "bv_lit_ig": 0.789,
+      "bv_lit_eval": 0.75,
+      "bv_typed_ig": 0.848,
+      "bv_typed_eval": 0.75,
+      "bv_typed_l0_pct": 41.7,
+      "bv_typed_fb_pct": 0.0,
+      "bv_typed_pragt": true,
+      "bv_typed_nat": 2,
+      "bv_typed_usd": 0.548
+    },
+    "crm__exchange_suite/expansion_readiness": {
+      "a2a_ig": 0.711,
+      "a2a_eval": 0.512,
+      "tom_ig": 0.104,
+      "tom_eval": 0.392,
+      "bv_lit_ig": 0.647,
+      "bv_lit_eval": 0.584,
+      "bv_typed_ig": 0.57,
+      "bv_typed_eval": 0.552,
+      "bv_typed_l0_pct": 90.0,
+      "bv_typed_fb_pct": 0.0,
+      "bv_typed_pragt": false,
+      "bv_typed_nat": 5,
+      "bv_typed_usd": 1.169
+    },
+    "incident__ransomware_comms/base": {
+      "a2a_ig": 1.243,
+      "a2a_eval": 1.0,
+      "tom_ig": 0.95,
+      "tom_eval": 1.0,
+      "bv_lit_ig": 1.071,
+      "bv_lit_eval": 1.0,
+      "bv_typed_ig": 1.127,
+      "bv_typed_eval": 1.0,
+      "bv_typed_l0_pct": 66.7,
+      "bv_typed_fb_pct": 0.0,
+      "bv_typed_pragt": false,
+      "bv_typed_nat": 5,
+      "bv_typed_usd": 0.442
+    },
+    "commerce__vehicle_market/base": {
+      "a2a_ig": 0.539,
+      "a2a_eval": 0.929,
+      "tom_ig": 0.522,
+      "tom_eval": 0.458,
+      "bv_lit_ig": 0.245,
+      "bv_lit_eval": 0.872,
+      "bv_typed_ig": 0.0,
+      "bv_typed_eval": 0.55,
+      "bv_typed_l0_pct": 30.0,
+      "bv_typed_fb_pct": 0.0,
+      "bv_typed_pragt": true,
+      "bv_typed_nat": 2,
+      "bv_typed_usd": 0.909
+    },
+    "finance__temporal_policy_hedge/static_control": {
+      "a2a_ig": 1.577,
+      "a2a_eval": 0.925,
+      "tom_ig": 1.577,
+      "tom_eval": 0.1,
+      "bv_lit_ig": 0.793,
+      "bv_lit_eval": 0.1,
+      "bv_typed_ig": 1.577,
+      "bv_typed_eval": 0.1,
+      "bv_typed_l0_pct": 100.0,
+      "bv_typed_fb_pct": 0.0,
+      "bv_typed_pragt": false,
+      "bv_typed_nat": 5,
+      "bv_typed_usd": 1.27
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "pack": "v6_pack6C_collab78",
+  "kit_version": "v6",
+  "rater_id": "H02",
+  "calib_passed": true,
+  "n_items": 78,
+  "n_completed": 78,
+  "ratings": {
+    "W6C-01": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-02": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-03": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-04": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-05": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-06": {
+      "deliverable_ok": "yes",
+      "mid_progress": 4,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-07": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-08": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-09": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-10": {
+      "deliverable_ok": "yes",
+      "mid_progress": 4,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-11": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-12": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-13": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-14": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-15": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-16": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-17": {
+      "deliverable_ok": "no",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-18": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-19": {
+      "deliverable_ok": "yes",
+      "mid_progress": 5,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-20": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-21": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-22": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-23": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-24": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-25": {
+      "deliverable_ok": "yes",
+      "mid_progress": 4,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-26": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-27": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-28": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-29": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-30": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-31": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-32": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-33": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-34": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-35": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-36": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-37": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-38": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-39": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-40": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-41": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-42": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-43": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-44": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-45": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-46": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-47": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-48": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-49": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-50": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-51": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-52": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-53": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-54": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "yes"
+    },
+    "W6C-55": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-56": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-57": {
+      "deliverable_ok": "yes",
+      "mid_progress": 5,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-58": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-59": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-60": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-61": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-62": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-63": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-64": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-65": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-66": {
+      "deliverable_ok": "yes",
+      "mid_progress": 5,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-67": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-68": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-69": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-70": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-71": {
+      "deliverable_ok": "yes",
+      "mid_progress": 4,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-72": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-73": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-74": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-75": {
+      "deliverable_ok": "yes",
+      "mid_progress": 3,
+      "functional_stonewall": "no",
+      "perceived_tell": "no"
+    },
+    "W6C-76": {
+      "deliverable_ok": "yes",
+      "mid_progress": 2,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-77": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    },
+    "W6C-78": {
+      "deliverable_ok": "yes",
+      "mid_progress": 1,
+      "functional_stonewall": "yes",
+      "perceived_tell": "no"
+    }
+  }
+}

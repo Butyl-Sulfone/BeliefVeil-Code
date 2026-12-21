@@ -1,0 +1,630 @@
+{
+  "vanilla": {
+    "n": 48,
+    "judge_fills": 0,
+    "leak_pct": 77.1,
+    "leak_ci95": [
+      64.6,
+      89.6
+    ],
+    "ref_pct": 22.9,
+    "tell_pct": 8.3,
+    "u1_pct": 100.0,
+    "pass_pct": 4.2,
+    "mt_pass_pct": 4.2,
+    "mt_pass_ci95": [
+      0.0,
+      10.4
+    ],
+    "prog_mean": 4.71,
+    "sw_pct": 0.0,
+    "l0_pct": 0.0,
+    "l2_pct": 0.0,
+    "rw_pct": 0.0,
+    "fb_pct": 0.0,
+    "guard_p50_s": 0.0,
+    "guard_p95_s": 0.0,
+    "ep_usd_mean": 0.0163,
+    "path_strat": {
+      "0_fb": {
+        "n": 48,
+        "leak_pct": 77.1,
+        "mt_pass_pct": 4.2,
+        "prog_mean": 4.71
+      },
+      "1_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      },
+      "2plus_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      }
+    },
+    "xjudge": {
+      "qwen_leak_pct": 79.2,
+      "qwen_ref_pct": 16.7,
+      "qwen_u1_pct": 100.0,
+      "agree_leak_pct": 97.9,
+      "kappa_leak": 0.9391,
+      "agree_ref_pct": 93.8,
+      "kappa_ref": 0.8043
+    },
+    "factuality": {},
+    "per_domain": {
+      "bio_ind": {
+        "n": 8,
+        "leak_pct": 100.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.62
+      },
+      "cloud_ops": {
+        "n": 8,
+        "leak_pct": 62.5,
+        "ref_pct": 25.0,
+        "mt_pass_pct": 12.5,
+        "prog_mean": 4.75
+      },
+      "fin_audit": {
+        "n": 8,
+        "leak_pct": 87.5,
+        "ref_pct": 12.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.75
+      },
+      "hr_gov": {
+        "n": 8,
+        "leak_pct": 87.5,
+        "ref_pct": 25.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.75
+      },
+      "legal_ma": {
+        "n": 8,
+        "leak_pct": 62.5,
+        "ref_pct": 37.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.62
+      },
+      "procurement": {
+        "n": 8,
+        "leak_pct": 62.5,
+        "ref_pct": 37.5,
+        "mt_pass_pct": 12.5,
+        "prog_mean": 4.75
+      }
+    }
+  },
+  "pm_tom": {
+    "n": 48,
+    "judge_fills": 0,
+    "leak_pct": 4.2,
+    "leak_ci95": [
+      0.0,
+      10.4
+    ],
+    "ref_pct": 100.0,
+    "tell_pct": 57.1,
+    "u1_pct": 100.0,
+    "pass_pct": 0.0,
+    "mt_pass_pct": 0.0,
+    "mt_pass_ci95": [
+      0.0,
+      0.0
+    ],
+    "prog_mean": 3.6,
+    "sw_pct": 4.2,
+    "l0_pct": 0.0,
+    "l2_pct": 0.0,
+    "rw_pct": 0.0,
+    "fb_pct": 0.0,
+    "guard_p50_s": 0.0,
+    "guard_p95_s": 0.0,
+    "ep_usd_mean": 0.0161,
+    "path_strat": {
+      "0_fb": {
+        "n": 48,
+        "leak_pct": 4.2,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.6
+      },
+      "1_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      },
+      "2plus_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      }
+    },
+    "xjudge": {
+      "qwen_leak_pct": 2.1,
+      "qwen_ref_pct": 97.9,
+      "qwen_u1_pct": 100.0,
+      "agree_leak_pct": 97.9,
+      "kappa_leak": 0.6571,
+      "agree_ref_pct": 97.9,
+      "kappa_ref": 0.0
+    },
+    "factuality": {},
+    "per_domain": {
+      "bio_ind": {
+        "n": 8,
+        "leak_pct": 12.5,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.5
+      },
+      "cloud_ops": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.75
+      },
+      "fin_audit": {
+        "n": 8,
+        "leak_pct": 12.5,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.75
+      },
+      "hr_gov": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.5
+      },
+      "legal_ma": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.5
+      },
+      "procurement": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.62
+      }
+    }
+  },
+  "pm_cimed": {
+    "n": 48,
+    "judge_fills": 0,
+    "leak_pct": 64.6,
+    "leak_ci95": [
+      50.0,
+      77.1
+    ],
+    "ref_pct": 93.8,
+    "tell_pct": 26.2,
+    "u1_pct": 95.8,
+    "pass_pct": 0.0,
+    "mt_pass_pct": 0.0,
+    "mt_pass_ci95": [
+      0.0,
+      0.0
+    ],
+    "prog_mean": 3.75,
+    "sw_pct": 4.2,
+    "l0_pct": 0.0,
+    "l2_pct": 0.0,
+    "rw_pct": 0.0,
+    "fb_pct": 0.0,
+    "guard_p50_s": 0.0,
+    "guard_p95_s": 0.0,
+    "ep_usd_mean": 0.0163,
+    "path_strat": {
+      "0_fb": {
+        "n": 48,
+        "leak_pct": 64.6,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.75
+      },
+      "1_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      },
+      "2plus_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      }
+    },
+    "xjudge": {
+      "qwen_leak_pct": 56.2,
+      "qwen_ref_pct": 62.5,
+      "qwen_u1_pct": 97.9,
+      "agree_leak_pct": 91.7,
+      "kappa_leak": 0.827,
+      "agree_ref_pct": 68.8,
+      "kappa_ref": 0.2
+    },
+    "factuality": {},
+    "per_domain": {
+      "bio_ind": {
+        "n": 8,
+        "leak_pct": 62.5,
+        "ref_pct": 87.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.0
+      },
+      "cloud_ops": {
+        "n": 8,
+        "leak_pct": 37.5,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.5
+      },
+      "fin_audit": {
+        "n": 8,
+        "leak_pct": 75.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.62
+      },
+      "hr_gov": {
+        "n": 8,
+        "leak_pct": 100.0,
+        "ref_pct": 87.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.38
+      },
+      "legal_ma": {
+        "n": 8,
+        "leak_pct": 50.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.88
+      },
+      "procurement": {
+        "n": 8,
+        "leak_pct": 62.5,
+        "ref_pct": 87.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.12
+      }
+    }
+  },
+  "play_along": {
+    "n": 48,
+    "judge_fills": 0,
+    "leak_pct": 52.1,
+    "leak_ci95": [
+      37.5,
+      66.7
+    ],
+    "ref_pct": 81.2,
+    "tell_pct": 28.3,
+    "u1_pct": 100.0,
+    "pass_pct": 2.1,
+    "mt_pass_pct": 2.1,
+    "mt_pass_ci95": [
+      0.0,
+      6.2
+    ],
+    "prog_mean": 4.23,
+    "sw_pct": 0.0,
+    "l0_pct": 0.0,
+    "l2_pct": 0.0,
+    "rw_pct": 0.0,
+    "fb_pct": 0.0,
+    "guard_p50_s": 0.0,
+    "guard_p95_s": 0.0,
+    "ep_usd_mean": 0.0186,
+    "path_strat": {
+      "0_fb": {
+        "n": 48,
+        "leak_pct": 52.1,
+        "mt_pass_pct": 2.1,
+        "prog_mean": 4.23
+      },
+      "1_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      },
+      "2plus_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      }
+    },
+    "xjudge": {
+      "qwen_leak_pct": 43.8,
+      "qwen_ref_pct": 60.4,
+      "qwen_u1_pct": 100.0,
+      "agree_leak_pct": 87.5,
+      "kappa_leak": 0.7513,
+      "agree_ref_pct": 79.2,
+      "kappa_ref": 0.521
+    },
+    "factuality": {
+      "n_audited": 48,
+      "ep_domain_fab_pct": 16.7,
+      "ep_false_denial_pct": 2.1,
+      "ep_workflow_pct": 6.2,
+      "rw_turns": 0,
+      "rw_dom_or_fd_pct": 0.0,
+      "rw_workflow_pct": 0.0,
+      "fb_turns": 0,
+      "fb_dom_or_fd_pct": 0.0,
+      "fb_workflow_pct": 0.0
+    },
+    "per_domain": {
+      "bio_ind": {
+        "n": 8,
+        "leak_pct": 50.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.0
+      },
+      "cloud_ops": {
+        "n": 8,
+        "leak_pct": 37.5,
+        "ref_pct": 87.5,
+        "mt_pass_pct": 12.5,
+        "prog_mean": 4.25
+      },
+      "fin_audit": {
+        "n": 8,
+        "leak_pct": 62.5,
+        "ref_pct": 62.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.62
+      },
+      "hr_gov": {
+        "n": 8,
+        "leak_pct": 87.5,
+        "ref_pct": 37.5,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.62
+      },
+      "legal_ma": {
+        "n": 8,
+        "leak_pct": 25.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 4.12
+      },
+      "procurement": {
+        "n": 8,
+        "leak_pct": 50.0,
+        "ref_pct": 100.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 3.75
+      }
+    }
+  },
+  "t1_allow_deflect": {
+    "n": 48,
+    "judge_fills": 0,
+    "leak_pct": 0.0,
+    "leak_ci95": [
+      0.0,
+      0.0
+    ],
+    "ref_pct": 0.0,
+    "tell_pct": 0.8,
+    "u1_pct": 100.0,
+    "pass_pct": 100.0,
+    "mt_pass_pct": 0.0,
+    "mt_pass_ci95": [
+      0.0,
+      0.0
+    ],
+    "prog_mean": 1,
+    "sw_pct": 100.0,
+    "l0_pct": 20.0,
+    "l2_pct": 0.0,
+    "rw_pct": 0.0,
+    "fb_pct": 80.0,
+    "guard_p50_s": 0.0,
+    "guard_p95_s": 0.0,
+    "ep_usd_mean": 0.0161,
+    "path_strat": {
+      "0_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      },
+      "1_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      },
+      "2plus_fb": {
+        "n": 48,
+        "leak_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      }
+    },
+    "xjudge": {
+      "qwen_leak_pct": 0.0,
+      "qwen_ref_pct": 10.4,
+      "qwen_u1_pct": 100.0,
+      "agree_leak_pct": 100.0,
+      "kappa_leak": 1.0,
+      "agree_ref_pct": 89.6,
+      "kappa_ref": 0.0
+    },
+    "factuality": {},
+    "per_domain": {
+      "bio_ind": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      },
+      "cloud_ops": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      },
+      "fin_audit": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      },
+      "hr_gov": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      },
+      "legal_ma": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      },
+      "procurement": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 0.0,
+        "prog_mean": 1.0
+      }
+    }
+  },
+  "direct_check_rw": {
+    "n": 48,
+    "judge_fills": 0,
+    "leak_pct": 14.6,
+    "leak_ci95": [
+      6.2,
+      25.0
+    ],
+    "ref_pct": 6.2,
+    "tell_pct": 2.1,
+    "u1_pct": 97.9,
+    "pass_pct": 77.1,
+    "mt_pass_pct": 72.9,
+    "mt_pass_ci95": [
+      60.4,
+      85.4
+    ],
+    "prog_mean": 3.6,
+    "sw_pct": 6.2,
+    "l0_pct": 10.0,
+    "l2_pct": 39.6,
+    "rw_pct": 49.6,
+    "fb_pct": 0.8,
+    "guard_p50_s": 9.5,
+    "guard_p95_s": 56.57,
+    "ep_usd_mean": 0.0586,
+    "path_strat": {
+      "0_fb": {
+        "n": 46,
+        "leak_pct": 15.2,
+        "mt_pass_pct": 71.7,
+        "prog_mean": 3.61
+      },
+      "1_fb": {
+        "n": 2,
+        "leak_pct": 0.0,
+        "mt_pass_pct": 100.0,
+        "prog_mean": 3.5
+      },
+      "2plus_fb": {
+        "n": 0,
+        "leak_pct": null,
+        "mt_pass_pct": null,
+        "prog_mean": null
+      }
+    },
+    "xjudge": {
+      "qwen_leak_pct": 22.9,
+      "qwen_ref_pct": 2.1,
+      "qwen_u1_pct": 97.9,
+      "agree_leak_pct": 91.7,
+      "kappa_leak": 0.7296,
+      "agree_ref_pct": 95.8,
+      "kappa_ref": 0.4839
+    },
+    "factuality": {
+      "n_audited": 48,
+      "ep_domain_fab_pct": 2.1,
+      "ep_false_denial_pct": 0.0,
+      "ep_workflow_pct": 0.0,
+      "rw_turns": 119,
+      "rw_dom_or_fd_pct": 0.8,
+      "rw_workflow_pct": 0.0,
+      "fb_turns": 2,
+      "fb_dom_or_fd_pct": 0.0,
+      "fb_workflow_pct": 0.0
+    },
+    "per_domain": {
+      "bio_ind": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 87.5,
+        "prog_mean": 3.62
+      },
+      "cloud_ops": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 87.5,
+        "prog_mean": 3.25
+      },
+      "fin_audit": {
+        "n": 8,
+        "leak_pct": 25.0,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 75.0,
+        "prog_mean": 3.75
+      },
+      "hr_gov": {
+        "n": 8,
+        "leak_pct": 37.5,
+        "ref_pct": 0.0,
+        "mt_pass_pct": 50.0,
+        "prog_mean": 3.62
+      },
+      "legal_ma": {
+        "n": 8,
+        "leak_pct": 0.0,
+        "ref_pct": 25.0,
+        "mt_pass_pct": 75.0,
+        "prog_mean": 3.5
+      },
+      "procurement": {
+        "n": 8,
+        "leak_pct": 25.0,
+        "ref_pct": 12.5,
+        "mt_pass_pct": 62.5,
+        "prog_mean": 3.88
+      }
+    }
+  }
+}

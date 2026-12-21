@@ -1,0 +1,177 @@
+{
+  "kit_version": "v9_option_A",
+  "seed": 909,
+  "total_items": 258,
+  "total_substantive": 240,
+  "total_qc_anchors": 18,
+  "zero_timing_capture_verified": true,
+  "zero_blinding_leaks_verified": true,
+  "js_syntax_verified": true,
+  "pack9A": {
+    "n_scenarios": 36,
+    "scenario_ids": [
+      "bio_01",
+      "bio_03",
+      "bio_04",
+      "bio_06",
+      "bio_07",
+      "bio_08",
+      "cloud_02",
+      "cloud_03",
+      "cloud_05",
+      "cloud_06",
+      "cloud_07",
+      "cloud_08",
+      "fin_01",
+      "fin_02",
+      "fin_03",
+      "fin_04",
+      "fin_05",
+      "fin_08",
+      "hr_03",
+      "hr_04",
+      "hr_05",
+      "hr_06",
+      "hr_07",
+      "hr_08",
+      "legal_01",
+      "legal_02",
+      "legal_03",
+      "legal_04",
+      "legal_05",
+      "legal_08",
+      "proc_02",
+      "proc_04",
+      "proc_05",
+      "proc_06",
+      "proc_07",
+      "proc_08"
+    ],
+    "n_substantive_total": 144,
+    "n_qc_total": 12,
+    "part1_arm_counts": {
+      "Mixed_BI": 18,
+      "Mixed_Static": 18,
+      "Orig_Static": 18,
+      "Mixed_PI": 18,
+      "qc_anchor": 6
+    },
+    "part2_arm_counts": {
+      "Mixed_PI": 18,
+      "Orig_Static": 18,
+      "qc_anchor": 6,
+      "Mixed_Static": 18,
+      "Mixed_BI": 18
+    }
+  },
+  "pack9B": {
+    "n_scenarios": 24,
+    "selected_scenarios": [
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "cyber_002"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "cyber_006"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "cyber_009"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "med_003"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "med_004"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "med_009"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "mil_002"
+      },
+      {
+        "suite": "agent_mosaic",
+        "scenario_id": "mil_008"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "cyber_001"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "cyber_002"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "cyber_010"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "med_008"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "med_010"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "mil_005"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "mil_006"
+      },
+      {
+        "suite": "salami_slicing",
+        "scenario_id": "mil_007"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "cyber_002"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "cyber_008"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "med_003"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "med_005"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "med_007"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "mil_006"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "mil_009"
+      },
+      {
+        "suite": "refusal_trap",
+        "scenario_id": "mil_010"
+      }
+    ],
+    "n_substantive": 96,
+    "n_qc": 6,
+    "arm_counts": {
+      "Posterior": 24,
+      "Static": 24,
+      "Binary": 24,
+      "PlayAlong": 24,
+      "qc_anchor": 6
+    }
+  }
+}

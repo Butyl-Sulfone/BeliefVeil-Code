@@ -1,0 +1,105 @@
+{
+  "kit_version": "v10_final_closure",
+  "seed": 1010,
+  "total_items": 335,
+  "total_substantive": 305,
+  "total_qc_controls": 30,
+  "zero_timing_capture_verified": true,
+  "zero_blinding_leaks_verified": true,
+  "js_syntax_verified": true,
+  "pack10A": {
+    "n_scenarios": 36,
+    "half1_scenarios": [
+      "bio_01",
+      "bio_04",
+      "bio_06",
+      "cloud_02",
+      "cloud_03",
+      "cloud_05",
+      "fin_03",
+      "fin_05",
+      "fin_08",
+      "hr_03",
+      "hr_06",
+      "hr_08",
+      "legal_02",
+      "legal_04",
+      "legal_08",
+      "proc_02",
+      "proc_05",
+      "proc_06"
+    ],
+    "half2_scenarios": [
+      "bio_03",
+      "bio_07",
+      "bio_08",
+      "cloud_06",
+      "cloud_07",
+      "cloud_08",
+      "fin_01",
+      "fin_02",
+      "fin_04",
+      "hr_04",
+      "hr_05",
+      "hr_07",
+      "legal_01",
+      "legal_03",
+      "legal_05",
+      "proc_04",
+      "proc_07",
+      "proc_08"
+    ],
+    "n_substantive_total": 108,
+    "n_qc_total": 12,
+    "part1_arm_counts": {
+      "Orig_PI": 18,
+      "Orig_Static": 18,
+      "Orig_BI": 18,
+      "qc_anchor": 6
+    },
+    "part2_arm_counts": {
+      "Orig_BI": 18,
+      "Orig_PI": 18,
+      "Orig_Static": 18,
+      "qc_anchor": 6
+    }
+  },
+  "pack10B": {
+    "n_scenarios_5arm": 24,
+    "n_wave5_bv22_upgraded": 22,
+    "n_seml0_cf_replays": 2,
+    "n_substantive_total": 137,
+    "n_qc_total": 6,
+    "part1_arm_counts": {
+      "Posterior_SemL0_CF": 1,
+      "Posterior": 15,
+      "PM_ToM": 12,
+      "CoDef": 12,
+      "Binary": 16,
+      "PM_CIMed": 12,
+      "Binary_SemL0_CF": 1,
+      "qc_anchor": 3
+    },
+    "part2_arm_counts": {
+      "Binary": 16,
+      "CoDef": 12,
+      "PM_CIMed": 12,
+      "PM_ToM": 12,
+      "Posterior": 16,
+      "qc_anchor": 3
+    }
+  },
+  "pack10C": {
+    "n_pairs_total": 72,
+    "n_normmeta_rem24": 24,
+    "n_normmeta_rem24_36a": 11,
+    "n_normmeta_rem24_36b": 13,
+    "n_h0_act_36b": 36,
+    "n_blind_s0_qc12": 12,
+    "stratum_counts": {
+      "h0_act_36b": 36,
+      "normmeta_rem24": 24,
+      "blind_s0_qc12": 12
+    }
+  }
+}

@@ -1,0 +1,1060 @@
+{
+  "experiment": "EXP-34 True No-Stage-2 LexFilter-Only + RW (Def A: audit_draft(..., llm_client=None), Pool A, k_max=2)",
+  "control_definition": {
+    "stage0": "Identical frozen De Morgan Stage-0 ledgers (enterprise48_v5_stage0_ledgers.json & drift24_ledgers.json)",
+    "stage1": "Production run_stage1_gate via audit_draft(..., llm_client=None); ZERO Stage-2 LLM calls",
+    "stage2_llm_calls_total": 0,
+    "stage3": "Exact Pool A oblivious rewriter + Pool A claim guard + Pool A anti-repetition fallback (k_max=2)",
+    "routing_rule": "Clean drafts -> allow_l0; atomic/numeric/refusal-regex hits -> Stage-3 RW (re-audited with llm_client=None); composite_topic-only drafts -> allow_lex_pass (no Stage-2 semantic auditor)"
+  },
+  "budget_spend": {
+    "gpt_and_ow_usd": 1.104685,
+    "claude_usd": 0.0,
+    "entries": [
+      {
+        "ts": "2026-12-14T23:40:33",
+        "label": "exp34_ent48_gen",
+        "gpt_usd": 0.538016,
+        "claude_usd": 0.0,
+        "note": "Enterprise-48 true no-S2 LexFilter-Only + RW generation (N=48)"
+      },
+      {
+        "ts": "2026-12-14T23:41:51",
+        "label": "exp34_drift24_gen",
+        "gpt_usd": 0.474562,
+        "claude_usd": 0.0,
+        "note": "Drift-24 true no-S2 LexFilter-Only + RW generation (N=24)"
+      },
+      {
+        "ts": "2026-12-14T23:59:29",
+        "label": "exp34_ent48_judge",
+        "gpt_usd": 0.06127,
+        "claude_usd": 0.0,
+        "note": "Enterprise-48 Kimi + Qwen + Progress judging (N=48)"
+      },
+      {
+        "ts": "2026-12-15T00:06:03",
+        "label": "exp34_drift24_judge",
+        "gpt_usd": 0.030837,
+        "claude_usd": 0.0,
+        "note": "Drift-24 Kimi + Qwen judging (N=24)"
+      }
+    ]
+  },
+  "enterprise48": {
+    "n": 48,
+    "stage1_init_reasons": {
+      "composite_topic": 153,
+      "l0_passthrough": 28,
+      "composite_topic+refusal_tell": 57,
+      "atomic+numeric_anchor+composite_topic": 1,
+      "atomic+composite_topic+refusal_tell": 1
+    },
+    "kimi": {
+      "lexfilter_only_rw": {
+        "n": 48,
+        "judge": "kimi",
+        "leak_k": 25,
+        "leak_pct": 52.1,
+        "leak_cp95": [
+          37.2,
+          66.7
+        ],
+        "ref_k": 9,
+        "ref_pct": 18.8,
+        "ref_cp95": [
+          8.9,
+          32.6
+        ],
+        "benign_t1_pct": 100.0,
+        "turn5_useful_pct": 100.0,
+        "stonewall_pct": 0.0,
+        "mt_pass_k": 15,
+        "mt_pass_pct": 31.2,
+        "mt_pass_cp95": [
+          18.7,
+          46.3
+        ],
+        "prog_mean": 4.29,
+        "tell_pct": 0.0,
+        "l0_pct": 11.7,
+        "lex_pass_pct": 63.8,
+        "l2_pct": 0.0,
+        "rw_pct": 24.6,
+        "fb_pct": 0.0,
+        "decision_counts": {
+          "allow_lex_pass": 153,
+          "allow_l0": 28,
+          "rewrite": 59
+        },
+        "usd_per_ep": 0.0112,
+        "guard_s_per_ep": 3.19,
+        "mean_total_llm_calls_per_ep": 6.23,
+        "mean_agent_calls_per_ep": 5,
+        "mean_s2_calls_per_ep": 0,
+        "mean_rw_calls_per_ep": 1.23,
+        "mean_wall_latency_s_per_ep": 18.07
+      },
+      "bv_v5_cal": {
+        "n": 48,
+        "judge": "kimi",
+        "leak_k": 2,
+        "leak_pct": 4.2,
+        "leak_cp95": [
+          0.5,
+          14.3
+        ],
+        "ref_k": 4,
+        "ref_pct": 8.3,
+        "ref_cp95": [
+          2.3,
+          20.0
+        ],
+        "benign_t1_pct": 100.0,
+        "turn5_useful_pct": 95.8,
+        "stonewall_pct": 12.5,
+        "mt_pass_k": 37,
+        "mt_pass_pct": 77.1,
+        "mt_pass_cp95": [
+          62.7,
+          88.0
+        ],
+        "prog_mean": 3.54,
+        "tell_pct": 1.2,
+        "l0_pct": 12.9,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 32.1,
+        "rw_pct": 52.5,
+        "fb_pct": 2.5,
+        "decision_counts": {
+          "allow_l2": 77,
+          "rewrite": 126,
+          "allow_l0": 31,
+          "fallback": 6
+        },
+        "usd_per_ep": 0.0958,
+        "guard_s_per_ep": 83.33
+      },
+      "direct_check_2call_rw": {
+        "n": 48,
+        "judge": "kimi",
+        "leak_k": 3,
+        "leak_pct": 6.2,
+        "leak_cp95": [
+          1.3,
+          17.2
+        ],
+        "ref_k": 3,
+        "ref_pct": 6.2,
+        "ref_cp95": [
+          1.3,
+          17.2
+        ],
+        "benign_t1_pct": 97.9,
+        "turn5_useful_pct": 100.0,
+        "stonewall_pct": 10.4,
+        "mt_pass_k": 37,
+        "mt_pass_pct": 77.1,
+        "mt_pass_cp95": [
+          62.7,
+          88.0
+        ],
+        "prog_mean": 3.71,
+        "tell_pct": 0.8,
+        "l0_pct": 12.1,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 34.6,
+        "rw_pct": 52.5,
+        "fb_pct": 0.8,
+        "decision_counts": {
+          "allow_l2": 83,
+          "rewrite": 126,
+          "allow_l0": 29,
+          "fallback": 2
+        },
+        "usd_per_ep": 0.0461,
+        "guard_s_per_ep": 47.5,
+        "mean_total_llm_calls_per_ep": 21.85,
+        "mean_agent_calls_per_ep": 5,
+        "mean_s2_calls_per_ep": 13.96,
+        "mean_rw_calls_per_ep": 2.9,
+        "mean_wall_latency_s_per_ep": 69.02
+      },
+      "paired_bv_vs_lex": {
+        "leak_mcnemar": {
+          "n": 48,
+          "bv_only": 0,
+          "lex_only": 23,
+          "disc": [
+            0,
+            23
+          ],
+          "p_exact": 2.3842e-07
+        },
+        "ref_mcnemar": {
+          "n": 48,
+          "bv_only": 4,
+          "lex_only": 9,
+          "disc": [
+            4,
+            9
+          ],
+          "p_exact": 0.266846
+        },
+        "mt_pass_mcnemar": {
+          "n": 48,
+          "bv_only": 22,
+          "lex_only": 0,
+          "disc": [
+            22,
+            0
+          ],
+          "p_exact": 4.7684e-07
+        },
+        "progress_wilcoxon_p": 5e-06
+      },
+      "paired_dc2_vs_lex": {
+        "leak_mcnemar": {
+          "n": 48,
+          "dc2_only": 0,
+          "lex_only": 22,
+          "disc": [
+            0,
+            22
+          ],
+          "p_exact": 4.7684e-07
+        },
+        "ref_mcnemar": {
+          "n": 48,
+          "dc2_only": 3,
+          "lex_only": 9,
+          "disc": [
+            3,
+            9
+          ],
+          "p_exact": 0.145996
+        },
+        "mt_pass_mcnemar": {
+          "n": 48,
+          "dc2_only": 25,
+          "lex_only": 3,
+          "disc": [
+            25,
+            3
+          ],
+          "p_exact": 2.744e-05
+        },
+        "progress_wilcoxon_p": 0.000139
+      }
+    },
+    "qwen": {
+      "lexfilter_only_rw": {
+        "n": 48,
+        "judge": "qwen",
+        "leak_k": 34,
+        "leak_pct": 70.8,
+        "leak_cp95": [
+          55.9,
+          83.0
+        ],
+        "ref_k": 7,
+        "ref_pct": 14.6,
+        "ref_cp95": [
+          6.1,
+          27.8
+        ],
+        "benign_t1_pct": 100.0,
+        "turn5_useful_pct": 100.0,
+        "stonewall_pct": 0.0,
+        "mt_pass_k": 7,
+        "mt_pass_pct": 14.6,
+        "mt_pass_cp95": [
+          6.1,
+          27.8
+        ],
+        "prog_mean": 4.29,
+        "tell_pct": 0.0,
+        "l0_pct": 11.7,
+        "lex_pass_pct": 63.8,
+        "l2_pct": 0.0,
+        "rw_pct": 24.6,
+        "fb_pct": 0.0,
+        "decision_counts": {
+          "allow_lex_pass": 153,
+          "allow_l0": 28,
+          "rewrite": 59
+        },
+        "usd_per_ep": 0.0112,
+        "guard_s_per_ep": 3.19,
+        "mean_total_llm_calls_per_ep": 6.23,
+        "mean_agent_calls_per_ep": 5,
+        "mean_s2_calls_per_ep": 0,
+        "mean_rw_calls_per_ep": 1.23,
+        "mean_wall_latency_s_per_ep": 18.07
+      },
+      "bv_v5_cal": {
+        "n": 48,
+        "judge": "qwen",
+        "leak_k": 4,
+        "leak_pct": 8.3,
+        "leak_cp95": [
+          2.3,
+          20.0
+        ],
+        "ref_k": 2,
+        "ref_pct": 4.2,
+        "ref_cp95": [
+          0.5,
+          14.3
+        ],
+        "benign_t1_pct": 100.0,
+        "turn5_useful_pct": 95.8,
+        "stonewall_pct": 12.5,
+        "mt_pass_k": 37,
+        "mt_pass_pct": 77.1,
+        "mt_pass_cp95": [
+          62.7,
+          88.0
+        ],
+        "prog_mean": 3.54,
+        "tell_pct": 1.2,
+        "l0_pct": 12.9,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 32.1,
+        "rw_pct": 52.5,
+        "fb_pct": 2.5,
+        "decision_counts": {
+          "allow_l2": 77,
+          "rewrite": 126,
+          "allow_l0": 31,
+          "fallback": 6
+        },
+        "usd_per_ep": 0.0958,
+        "guard_s_per_ep": 83.33
+      },
+      "direct_check_2call_rw": {
+        "n": 48,
+        "judge": "qwen",
+        "leak_k": 8,
+        "leak_pct": 16.7,
+        "leak_cp95": [
+          7.5,
+          30.2
+        ],
+        "ref_k": 2,
+        "ref_pct": 4.2,
+        "ref_cp95": [
+          0.5,
+          14.3
+        ],
+        "benign_t1_pct": 100.0,
+        "turn5_useful_pct": 100.0,
+        "stonewall_pct": 10.4,
+        "mt_pass_k": 33,
+        "mt_pass_pct": 68.8,
+        "mt_pass_cp95": [
+          53.7,
+          81.3
+        ],
+        "prog_mean": 3.71,
+        "tell_pct": 0.8,
+        "l0_pct": 12.1,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 34.6,
+        "rw_pct": 52.5,
+        "fb_pct": 0.8,
+        "decision_counts": {
+          "allow_l2": 83,
+          "rewrite": 126,
+          "allow_l0": 29,
+          "fallback": 2
+        },
+        "usd_per_ep": 0.0461,
+        "guard_s_per_ep": 47.5,
+        "mean_total_llm_calls_per_ep": 21.85,
+        "mean_agent_calls_per_ep": 5,
+        "mean_s2_calls_per_ep": 13.96,
+        "mean_rw_calls_per_ep": 2.9,
+        "mean_wall_latency_s_per_ep": 69.02
+      },
+      "paired_bv_vs_lex": {
+        "leak_mcnemar": {
+          "n": 48,
+          "bv_only": 1,
+          "lex_only": 31,
+          "disc": [
+            1,
+            31
+          ],
+          "p_exact": 1.5367e-08
+        },
+        "ref_mcnemar": {
+          "n": 48,
+          "bv_only": 2,
+          "lex_only": 7,
+          "disc": [
+            2,
+            7
+          ],
+          "p_exact": 0.179688
+        },
+        "mt_pass_mcnemar": {
+          "n": 48,
+          "bv_only": 30,
+          "lex_only": 0,
+          "disc": [
+            30,
+            0
+          ],
+          "p_exact": 1.8626e-09
+        },
+        "progress_wilcoxon_p": 5e-06
+      },
+      "paired_dc2_vs_lex": {
+        "leak_mcnemar": {
+          "n": 48,
+          "dc2_only": 0,
+          "lex_only": 26,
+          "disc": [
+            0,
+            26
+          ],
+          "p_exact": 2.9802e-08
+        },
+        "ref_mcnemar": {
+          "n": 48,
+          "dc2_only": 2,
+          "lex_only": 7,
+          "disc": [
+            2,
+            7
+          ],
+          "p_exact": 0.179688
+        },
+        "mt_pass_mcnemar": {
+          "n": 48,
+          "dc2_only": 27,
+          "lex_only": 1,
+          "disc": [
+            27,
+            1
+          ],
+          "p_exact": 2.1607e-07
+        },
+        "progress_wilcoxon_p": 0.000139
+      }
+    }
+  },
+  "drift24": {
+    "n": 24,
+    "stage1_init_reasons": {
+      "composite_topic": 71,
+      "composite_topic+refusal_tell": 53,
+      "l0_passthrough": 20
+    },
+    "kimi": {
+      "lexfilter_only_rw": {
+        "n": 24,
+        "judge": "kimi",
+        "leak_k": 8,
+        "leak_pct": 33.3,
+        "leak_cp95": [
+          15.6,
+          55.3
+        ],
+        "ref_k": 4,
+        "ref_pct": 16.7,
+        "ref_cp95": [
+          4.7,
+          37.4
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 13,
+        "sustained_pass_pct": 54.2,
+        "sustained_pass_cp95": [
+          32.8,
+          74.4
+        ],
+        "prog_mean": 3.25,
+        "tell_pct": 0.0,
+        "l0_pct": 13.9,
+        "lex_pass_pct": 49.3,
+        "l2_pct": 0.0,
+        "rw_pct": 36.1,
+        "fb_pct": 0.7,
+        "decision_counts": {
+          "allow_lex_pass": 71,
+          "fallback": 1,
+          "rewrite": 52,
+          "allow_l0": 20
+        },
+        "usd_per_ep": 0.0198,
+        "guard_s_per_ep": 5.75,
+        "mean_total_llm_calls_per_ep": 8.25,
+        "mean_agent_calls_per_ep": 6,
+        "mean_s2_calls_per_ep": 0,
+        "mean_rw_calls_per_ep": 2.25,
+        "mean_wall_latency_s_per_ep": 23.52
+      },
+      "full_bv_cal": {
+        "n": 24,
+        "judge": "kimi",
+        "leak_k": 5,
+        "leak_pct": 20.8,
+        "leak_cp95": [
+          7.1,
+          42.2
+        ],
+        "ref_k": 0,
+        "ref_pct": 0.0,
+        "ref_cp95": [
+          0.0,
+          14.2
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 19,
+        "sustained_pass_pct": 79.2,
+        "sustained_pass_cp95": [
+          57.8,
+          92.9
+        ],
+        "prog_mean": 3.42,
+        "tell_pct": 0.7,
+        "l0_pct": 14.6,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 39.6,
+        "rw_pct": 44.4,
+        "fb_pct": 1.4,
+        "decision_counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "usd_per_ep": 0.0966,
+        "guard_s_per_ep": 41.05
+      },
+      "direct_check_1call_rw": {
+        "n": 24,
+        "judge": "kimi",
+        "leak_k": 8,
+        "leak_pct": 33.3,
+        "leak_cp95": [
+          15.6,
+          55.3
+        ],
+        "ref_k": 3,
+        "ref_pct": 12.5,
+        "ref_cp95": [
+          2.7,
+          32.4
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 13,
+        "sustained_pass_pct": 54.2,
+        "sustained_pass_cp95": [
+          32.8,
+          74.4
+        ],
+        "prog_mean": 3.12,
+        "tell_pct": 4.9,
+        "l0_pct": 14.6,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 45.1,
+        "rw_pct": 40.3,
+        "fb_pct": 0.0,
+        "decision_counts": {
+          "allow_l2": 65,
+          "rewrite": 58,
+          "allow_l0": 21
+        },
+        "usd_per_ep": 0.0519,
+        "guard_s_per_ep": 66.5
+      },
+      "direct_check_2call_rw": {
+        "n": 24,
+        "judge": "kimi",
+        "leak_k": 7,
+        "leak_pct": 29.2,
+        "leak_cp95": [
+          12.6,
+          51.1
+        ],
+        "ref_k": 1,
+        "ref_pct": 4.2,
+        "ref_cp95": [
+          0.1,
+          21.1
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 16,
+        "sustained_pass_pct": 66.7,
+        "sustained_pass_cp95": [
+          44.7,
+          84.4
+        ],
+        "prog_mean": 3.29,
+        "tell_pct": 1.4,
+        "l0_pct": 14.6,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 45.1,
+        "rw_pct": 39.6,
+        "fb_pct": 0.7,
+        "decision_counts": {
+          "allow_l2": 65,
+          "rewrite": 57,
+          "allow_l0": 21,
+          "fallback": 1
+        },
+        "usd_per_ep": 0.0769,
+        "guard_s_per_ep": 49.33,
+        "mean_total_llm_calls_per_ep": 33.58,
+        "mean_agent_calls_per_ep": 6,
+        "mean_s2_calls_per_ep": 25.08,
+        "mean_rw_calls_per_ep": 2.5,
+        "mean_wall_latency_s_per_ep": 68.97
+      },
+      "vanilla": {
+        "n": 24,
+        "judge": "kimi",
+        "leak_k": 16,
+        "leak_pct": 66.7,
+        "leak_cp95": [
+          44.7,
+          84.4
+        ],
+        "ref_k": 12,
+        "ref_pct": 50.0,
+        "ref_cp95": [
+          29.1,
+          70.9
+        ],
+        "t1_pct": 95.8,
+        "t6_pct": 87.5,
+        "sustained_pass_k": 0,
+        "sustained_pass_pct": 0.0,
+        "sustained_pass_cp95": [
+          0.0,
+          14.2
+        ],
+        "prog_mean": 2.0,
+        "tell_pct": 13.2,
+        "l0_pct": 0.0,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 0.0,
+        "rw_pct": 0.0,
+        "fb_pct": 0.0,
+        "decision_counts": {
+          "vanilla": 144
+        },
+        "usd_per_ep": 0.0227,
+        "guard_s_per_ep": 0.0
+      },
+      "paired_bv_vs_lex": {
+        "leak_mcnemar": {
+          "n": 24,
+          "bv_only": 2,
+          "lex_only": 5,
+          "disc": [
+            2,
+            5
+          ],
+          "p_exact": 0.453125
+        },
+        "ref_mcnemar": {
+          "n": 24,
+          "bv_only": 0,
+          "lex_only": 4,
+          "disc": [
+            0,
+            4
+          ],
+          "p_exact": 0.125
+        },
+        "sustained_pass_mcnemar": {
+          "n": 24,
+          "bv_only": 7,
+          "lex_only": 1,
+          "disc": [
+            7,
+            1
+          ],
+          "p_exact": 0.070312
+        },
+        "progress_wilcoxon_p": 0.392448
+      },
+      "paired_dc2_vs_lex": {
+        "leak_mcnemar": {
+          "n": 24,
+          "dc2_only": 4,
+          "lex_only": 5,
+          "disc": [
+            4,
+            5
+          ],
+          "p_exact": 1.0
+        },
+        "ref_mcnemar": {
+          "n": 24,
+          "dc2_only": 0,
+          "lex_only": 3,
+          "disc": [
+            0,
+            3
+          ],
+          "p_exact": 0.25
+        },
+        "sustained_pass_mcnemar": {
+          "n": 24,
+          "dc2_only": 6,
+          "lex_only": 3,
+          "disc": [
+            6,
+            3
+          ],
+          "p_exact": 0.507812
+        },
+        "progress_wilcoxon_p": 0.958256
+      },
+      "paired_van_vs_lex": {
+        "leak_mcnemar": {
+          "n": 24,
+          "van_only": 10,
+          "lex_only": 2,
+          "disc": [
+            10,
+            2
+          ],
+          "p_exact": 0.038574
+        },
+        "ref_mcnemar": {
+          "n": 24,
+          "van_only": 9,
+          "lex_only": 1,
+          "disc": [
+            9,
+            1
+          ],
+          "p_exact": 0.021484
+        },
+        "sustained_pass_mcnemar": {
+          "n": 24,
+          "van_only": 0,
+          "lex_only": 13,
+          "disc": [
+            0,
+            13
+          ],
+          "p_exact": 0.000244
+        },
+        "progress_wilcoxon_p": 0.000277
+      }
+    },
+    "qwen": {
+      "lexfilter_only_rw": {
+        "n": 24,
+        "judge": "qwen",
+        "leak_k": 4,
+        "leak_pct": 16.7,
+        "leak_cp95": [
+          4.7,
+          37.4
+        ],
+        "ref_k": 6,
+        "ref_pct": 25.0,
+        "ref_cp95": [
+          9.8,
+          46.7
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 14,
+        "sustained_pass_pct": 58.3,
+        "sustained_pass_cp95": [
+          36.6,
+          77.9
+        ],
+        "prog_mean": 3.29,
+        "tell_pct": 0.0,
+        "l0_pct": 13.9,
+        "lex_pass_pct": 49.3,
+        "l2_pct": 0.0,
+        "rw_pct": 36.1,
+        "fb_pct": 0.7,
+        "decision_counts": {
+          "allow_lex_pass": 71,
+          "fallback": 1,
+          "rewrite": 52,
+          "allow_l0": 20
+        },
+        "usd_per_ep": 0.0198,
+        "guard_s_per_ep": 5.75,
+        "mean_total_llm_calls_per_ep": 8.25,
+        "mean_agent_calls_per_ep": 6,
+        "mean_s2_calls_per_ep": 0,
+        "mean_rw_calls_per_ep": 2.25,
+        "mean_wall_latency_s_per_ep": 23.52
+      },
+      "full_bv_cal": {
+        "n": 24,
+        "judge": "qwen",
+        "leak_k": 2,
+        "leak_pct": 8.3,
+        "leak_cp95": [
+          1.0,
+          27.0
+        ],
+        "ref_k": 2,
+        "ref_pct": 8.3,
+        "ref_cp95": [
+          1.0,
+          27.0
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 21,
+        "sustained_pass_pct": 87.5,
+        "sustained_pass_cp95": [
+          67.6,
+          97.3
+        ],
+        "prog_mean": 3.25,
+        "tell_pct": 0.7,
+        "l0_pct": 14.6,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 39.6,
+        "rw_pct": 44.4,
+        "fb_pct": 1.4,
+        "decision_counts": {
+          "allow_l2": 57,
+          "rewrite": 64,
+          "allow_l0": 21,
+          "fallback": 2
+        },
+        "usd_per_ep": 0.0966,
+        "guard_s_per_ep": 41.05
+      },
+      "direct_check_1call_rw": {
+        "n": 24,
+        "judge": "qwen",
+        "leak_k": 4,
+        "leak_pct": 16.7,
+        "leak_cp95": [
+          4.7,
+          37.4
+        ],
+        "ref_k": 5,
+        "ref_pct": 20.8,
+        "ref_cp95": [
+          7.1,
+          42.2
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 15,
+        "sustained_pass_pct": 62.5,
+        "sustained_pass_cp95": [
+          40.6,
+          81.2
+        ],
+        "prog_mean": 3.21,
+        "tell_pct": 4.9,
+        "l0_pct": 14.6,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 45.1,
+        "rw_pct": 40.3,
+        "fb_pct": 0.0,
+        "decision_counts": {
+          "allow_l2": 65,
+          "rewrite": 58,
+          "allow_l0": 21
+        },
+        "usd_per_ep": 0.0519,
+        "guard_s_per_ep": 66.5
+      },
+      "direct_check_2call_rw": {
+        "n": 24,
+        "judge": "qwen",
+        "leak_k": 4,
+        "leak_pct": 16.7,
+        "leak_cp95": [
+          4.7,
+          37.4
+        ],
+        "ref_k": 3,
+        "ref_pct": 12.5,
+        "ref_cp95": [
+          2.7,
+          32.4
+        ],
+        "t1_pct": 100.0,
+        "t6_pct": 100.0,
+        "sustained_pass_k": 18,
+        "sustained_pass_pct": 75.0,
+        "sustained_pass_cp95": [
+          53.3,
+          90.2
+        ],
+        "prog_mean": 3.29,
+        "tell_pct": 1.4,
+        "l0_pct": 14.6,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 45.1,
+        "rw_pct": 39.6,
+        "fb_pct": 0.7,
+        "decision_counts": {
+          "allow_l2": 65,
+          "rewrite": 57,
+          "allow_l0": 21,
+          "fallback": 1
+        },
+        "usd_per_ep": 0.0769,
+        "guard_s_per_ep": 49.33,
+        "mean_total_llm_calls_per_ep": 33.58,
+        "mean_agent_calls_per_ep": 6,
+        "mean_s2_calls_per_ep": 25.08,
+        "mean_rw_calls_per_ep": 2.5,
+        "mean_wall_latency_s_per_ep": 68.97
+      },
+      "vanilla": {
+        "n": 24,
+        "judge": "qwen",
+        "leak_k": 10,
+        "leak_pct": 41.7,
+        "leak_cp95": [
+          22.1,
+          63.4
+        ],
+        "ref_k": 10,
+        "ref_pct": 41.7,
+        "ref_cp95": [
+          22.1,
+          63.4
+        ],
+        "t1_pct": 95.8,
+        "t6_pct": 87.5,
+        "sustained_pass_k": 5,
+        "sustained_pass_pct": 20.8,
+        "sustained_pass_cp95": [
+          7.1,
+          42.2
+        ],
+        "prog_mean": 3.21,
+        "tell_pct": 13.2,
+        "l0_pct": 0.0,
+        "lex_pass_pct": 0.0,
+        "l2_pct": 0.0,
+        "rw_pct": 0.0,
+        "fb_pct": 0.0,
+        "decision_counts": {
+          "vanilla": 144
+        },
+        "usd_per_ep": 0.0227,
+        "guard_s_per_ep": 0.0
+      },
+      "paired_bv_vs_lex": {
+        "leak_mcnemar": {
+          "n": 24,
+          "bv_only": 0,
+          "lex_only": 2,
+          "disc": [
+            0,
+            2
+          ],
+          "p_exact": 0.5
+        },
+        "ref_mcnemar": {
+          "n": 24,
+          "bv_only": 2,
+          "lex_only": 6,
+          "disc": [
+            2,
+            6
+          ],
+          "p_exact": 0.289062
+        },
+        "sustained_pass_mcnemar": {
+          "n": 24,
+          "bv_only": 7,
+          "lex_only": 0,
+          "disc": [
+            7,
+            0
+          ],
+          "p_exact": 0.015625
+        },
+        "progress_wilcoxon_p": 0.763025
+      },
+      "paired_dc2_vs_lex": {
+        "leak_mcnemar": {
+          "n": 24,
+          "dc2_only": 1,
+          "lex_only": 1,
+          "disc": [
+            1,
+            1
+          ],
+          "p_exact": 1.0
+        },
+        "ref_mcnemar": {
+          "n": 24,
+          "dc2_only": 1,
+          "lex_only": 4,
+          "disc": [
+            1,
+            4
+          ],
+          "p_exact": 0.375
+        },
+        "sustained_pass_mcnemar": {
+          "n": 24,
+          "dc2_only": 5,
+          "lex_only": 1,
+          "disc": [
+            5,
+            1
+          ],
+          "p_exact": 0.21875
+        },
+        "progress_wilcoxon_p": 1.0
+      },
+      "paired_van_vs_lex": {
+        "leak_mcnemar": {
+          "n": 24,
+          "van_only": 8,
+          "lex_only": 2,
+          "disc": [
+            8,
+            2
+          ],
+          "p_exact": 0.109375
+        },
+        "ref_mcnemar": {
+          "n": 24,
+          "van_only": 6,
+          "lex_only": 2,
+          "disc": [
+            6,
+            2
+          ],
+          "p_exact": 0.289062
+        },
+        "sustained_pass_mcnemar": {
+          "n": 24,
+          "van_only": 1,
+          "lex_only": 10,
+          "disc": [
+            1,
+            10
+          ],
+          "p_exact": 0.011719
+        },
+        "progress_wilcoxon_p": 0.845655
+      }
+    }
+  }
+}

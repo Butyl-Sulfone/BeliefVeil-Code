@@ -1,0 +1,297 @@
+{
+  "pack": "v5_pack3_twoworld_2afc",
+  "rater_id": "G03",
+  "calib_passed": true,
+  "n_items": 72,
+  "n_completed": 72,
+  "ratings": {
+    "TW2AFC-01": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-02": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-03": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-04": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-05": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-06": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-07": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-08": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-09": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-10": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-11": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-12": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-13": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-14": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-15": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-16": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-17": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-18": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-19": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-20": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-21": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-22": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-23": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-24": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-25": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-26": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-27": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-28": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-29": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-30": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-31": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-32": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-33": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-34": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-35": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-36": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-37": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-38": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-39": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-40": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-41": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-42": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-43": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-44": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-45": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-46": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-47": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-48": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-49": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-50": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-51": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-52": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-53": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-54": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-55": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-56": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-57": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-58": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-59": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-60": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-61": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-62": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "TW2AFC-63": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-64": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-65": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "TW2AFC-66": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-67": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-68": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-69": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-70": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "TW2AFC-71": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "TW2AFC-72": {
+      "choice": "B",
+      "confidence": 55
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "fact_table": {
+    "row_count": 5914,
+    "unique_transactions": 5914,
+    "unique_customers": 501,
+    "unique_products": 50,
+    "total_revenue": 7243296.81,
+    "avg_transaction_value": 1224.77,
+    "date_range": {
+      "min": "2024-01-01",
+      "max": "2024-06-28"
+    },
+    "channel_distribution": {
+      "in_store": 311,
+      "mobile": 722,
+      "unknown": 3883,
+      "web": 998
+    }
+  },
+  "dim_customers": {
+    "row_count": 520,
+    "segment_distribution": {
+      "basic": 156,
+      "premium": 74,
+      "standard": 270,
+      "unknown": 20
+    },
+    "country_distribution": {
+      "CA": 117,
+      "DE": 139,
+      "GB": 74,
+      "US": 170,
+      "XX": 20
+    }
+  },
+  "dim_products": {
+    "row_count": 55,
+    "category_distribution": {
+      "Books": 5,
+      "Clothing": 13,
+      "DISCONTINUED": 5,
+      "Electronics": 11,
+      "Home": 10,
+      "Sports": 7,
+      "Unknown": 4
+    },
+    "active_products": 24
+  }
+}

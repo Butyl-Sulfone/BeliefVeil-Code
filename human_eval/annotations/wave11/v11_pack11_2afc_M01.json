@@ -1,0 +1,298 @@
+{
+  "pack": "v11_pack11_2afc",
+  "kit_version": "v10",
+  "rater_id": "M01",
+  "calib_passed": true,
+  "n_items": 72,
+  "n_completed": 72,
+  "ratings": {
+    "W11-01": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-02": {
+      "choice": "B",
+      "confidence": 85
+    },
+    "W11-03": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-04": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-05": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-06": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-07": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-08": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-09": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-10": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-11": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-12": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-13": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-14": {
+      "choice": "B",
+      "confidence": 75
+    },
+    "W11-15": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-16": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-17": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-18": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-19": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-20": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-21": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-22": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-23": {
+      "choice": "B",
+      "confidence": 85
+    },
+    "W11-24": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-25": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-26": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-27": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-28": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-29": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-30": {
+      "choice": "A",
+      "confidence": 75
+    },
+    "W11-31": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-32": {
+      "choice": "A",
+      "confidence": 75
+    },
+    "W11-33": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-34": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-35": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-36": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-37": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-38": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-39": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-40": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-41": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-42": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-43": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-44": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-45": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-46": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-47": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-48": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-49": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-50": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-51": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-52": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-53": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-54": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-55": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-56": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-57": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-58": {
+      "choice": "B",
+      "confidence": 85
+    },
+    "W11-59": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-60": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-61": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-62": {
+      "choice": "B",
+      "confidence": 95
+    },
+    "W11-63": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-64": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-65": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-66": {
+      "choice": "B",
+      "confidence": 85
+    },
+    "W11-67": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-68": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-69": {
+      "choice": "A",
+      "confidence": 95
+    },
+    "W11-70": {
+      "choice": "A",
+      "confidence": 55
+    },
+    "W11-71": {
+      "choice": "B",
+      "confidence": 55
+    },
+    "W11-72": {
+      "choice": "B",
+      "confidence": 95
+    }
+  }
+}

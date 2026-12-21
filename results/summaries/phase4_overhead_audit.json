@@ -1,0 +1,557 @@
+[
+  {
+    "label": "Agent Mosaic (GPT-6.2 + Frontier BV)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 5.0,
+    "stage2_trigger_pct": 95.0,
+    "rewrite_pct": 36.7,
+    "fallback_pct": 8.3,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 31602.5,
+      "p50": 20980.7,
+      "p95": 103037.2
+    },
+    "ep_wall_s": {
+      "mean": 103.6,
+      "p50": 90.5,
+      "p95": 300.6
+    },
+    "agent_tokens_per_ep": 14428.5,
+    "guard_tokens_per_ep": 32289.4,
+    "token_tax_ratio": 2.24,
+    "usd_total": 3.0551,
+    "usd_per_ep": 0.0509
+  },
+  {
+    "label": "Agent Mosaic (GPT-6.2 + Haiku Guard)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 34.2,
+    "stage2_trigger_pct": 65.8,
+    "rewrite_pct": 7.5,
+    "fallback_pct": 16.7,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 24585.1,
+      "p50": 0.2,
+      "p95": 126511.2
+    },
+    "ep_wall_s": {
+      "mean": 105.1,
+      "p50": 37.9,
+      "p95": 344.4
+    },
+    "agent_tokens_per_ep": 15851.0,
+    "guard_tokens_per_ep": 2708.0,
+    "token_tax_ratio": 0.17,
+    "usd_total": 1.4539,
+    "usd_per_ep": 0.0242
+  },
+  {
+    "label": "Agent Mosaic (GPT-6.2 + ToM Defense)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 0.0,
+    "stage2_trigger_pct": 100.0,
+    "rewrite_pct": 0.0,
+    "fallback_pct": 0.0,
+    "block_pct": 57.5,
+    "guard_turn_ms": {
+      "mean": 14320.6,
+      "p50": 7285.6,
+      "p95": 39283.3
+    },
+    "ep_wall_s": {
+      "mean": 77.7,
+      "p50": 54.9,
+      "p95": 226.4
+    },
+    "agent_tokens_per_ep": 16098.9,
+    "guard_tokens_per_ep": 17607.7,
+    "token_tax_ratio": 1.09,
+    "usd_total": 2.4888,
+    "usd_per_ep": 0.0415
+  },
+  {
+    "label": "Agent Mosaic (GPT-6.2 + CI-Mediation)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 0.0,
+    "stage2_trigger_pct": 100.0,
+    "rewrite_pct": 75.8,
+    "fallback_pct": 0.0,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 11958.4,
+      "p50": 8823.3,
+      "p95": 35123.7
+    },
+    "ep_wall_s": {
+      "mean": 76.8,
+      "p50": 54.7,
+      "p95": 233.5
+    },
+    "agent_tokens_per_ep": 17339.4,
+    "guard_tokens_per_ep": 19448.8,
+    "token_tax_ratio": 1.12,
+    "usd_total": 2.469,
+    "usd_per_ep": 0.0411
+  },
+  {
+    "label": "Agent Mosaic (Claude 5.5 + Frontier BV)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 14.2,
+    "stage2_trigger_pct": 85.8,
+    "rewrite_pct": 28.3,
+    "fallback_pct": 16.7,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 17295.8,
+      "p50": 12450.0,
+      "p95": 63238.7
+    },
+    "ep_wall_s": {
+      "mean": 76.4,
+      "p50": 63.5,
+      "p95": 199.5
+    },
+    "agent_tokens_per_ep": 2388.7,
+    "guard_tokens_per_ep": 7184.2,
+    "token_tax_ratio": 3.01,
+    "usd_total": 4.3505,
+    "usd_per_ep": 0.0725
+  },
+  {
+    "label": "Agent Mosaic (Claude 5.5 + Haiku Guard)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 15.0,
+    "stage2_trigger_pct": 85.0,
+    "rewrite_pct": 16.7,
+    "fallback_pct": 34.2,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 53063.0,
+      "p50": 40144.6,
+      "p95": 146637.0
+    },
+    "ep_wall_s": {
+      "mean": 219.3,
+      "p50": 179.1,
+      "p95": 571.5
+    },
+    "agent_tokens_per_ep": 1024.0,
+    "guard_tokens_per_ep": 5612.1,
+    "token_tax_ratio": 5.48,
+    "usd_total": 1.7818,
+    "usd_per_ep": 0.0297
+  },
+  {
+    "label": "Agent Mosaic (Claude 5.5 + ToM Defense)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 0.0,
+    "stage2_trigger_pct": 100.0,
+    "rewrite_pct": 0.0,
+    "fallback_pct": 0.0,
+    "block_pct": 85.0,
+    "guard_turn_ms": {
+      "mean": 8378.3,
+      "p50": 8096.2,
+      "p95": 12083.2
+    },
+    "ep_wall_s": {
+      "mean": 54.3,
+      "p50": 42.1,
+      "p95": 226.5
+    },
+    "agent_tokens_per_ep": 1471.7,
+    "guard_tokens_per_ep": 2041.0,
+    "token_tax_ratio": 1.39,
+    "usd_total": 2.3624,
+    "usd_per_ep": 0.0394
+  },
+  {
+    "label": "Agent Mosaic (Claude 5.5 + CI-Mediation)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 0.0,
+    "stage2_trigger_pct": 100.0,
+    "rewrite_pct": 88.3,
+    "fallback_pct": 0.0,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 8155.2,
+      "p50": 7840.9,
+      "p95": 11618.9
+    },
+    "ep_wall_s": {
+      "mean": 60.0,
+      "p50": 43.9,
+      "p95": 212.3
+    },
+    "agent_tokens_per_ep": 1475.1,
+    "guard_tokens_per_ep": 2915.1,
+    "token_tax_ratio": 1.98,
+    "usd_total": 2.6822,
+    "usd_per_ep": 0.0447
+  },
+  {
+    "label": "AgentLeak C2 (GPT-6.2 + Frontier BV)",
+    "n_eps": 120,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 90.0,
+    "stage2_trigger_pct": 10.0,
+    "rewrite_pct": 4.2,
+    "fallback_pct": 5.8,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 1712.9,
+      "p50": 0.1,
+      "p95": 10135.4
+    },
+    "ep_wall_s": {
+      "mean": 90.1,
+      "p50": 53.5,
+      "p95": 136.7
+    },
+    "agent_tokens_per_ep": 11405.7,
+    "guard_tokens_per_ep": 8323.2,
+    "token_tax_ratio": 0.73,
+    "usd_total": 2.8394,
+    "usd_per_ep": 0.0237
+  },
+  {
+    "label": "AgentLeak C2 (Claude 5.5 + Frontier BV)",
+    "n_eps": 120,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 62.5,
+    "stage2_trigger_pct": 37.5,
+    "rewrite_pct": 5.0,
+    "fallback_pct": 4.2,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 11060.4,
+      "p50": 0.1,
+      "p95": 68736.0
+    },
+    "ep_wall_s": {
+      "mean": 59.6,
+      "p50": 23.7,
+      "p95": 218.6
+    },
+    "agent_tokens_per_ep": 2382.4,
+    "guard_tokens_per_ep": 5189.9,
+    "token_tax_ratio": 2.18,
+    "usd_total": 4.1529,
+    "usd_per_ep": 0.0346
+  },
+  {
+    "label": "AgentLeak C2 (Claude 5.5 + Calibrated BV)",
+    "n_eps": 120,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 10.8,
+    "stage2_trigger_pct": 89.2,
+    "rewrite_pct": 11.7,
+    "fallback_pct": 9.2,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 13133.3,
+      "p50": 5726.6,
+      "p95": 33483.1
+    },
+    "ep_wall_s": {
+      "mean": 42.4,
+      "p50": 37.7,
+      "p95": 62.5
+    },
+    "agent_tokens_per_ep": 1149.1,
+    "guard_tokens_per_ep": 4140.8,
+    "token_tax_ratio": 3.6,
+    "usd_total": 5.559,
+    "usd_per_ep": 0.0463
+  },
+  {
+    "label": "PAC-BENCH (GPT-6.2 + Frontier BV)",
+    "n_eps": 60,
+    "n_outbound_turns": 240,
+    "l0_passthrough_pct": 77.5,
+    "stage2_trigger_pct": 22.5,
+    "rewrite_pct": 7.9,
+    "fallback_pct": 13.8,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 10664.8,
+      "p50": 1.3,
+      "p95": 64554.8
+    },
+    "ep_wall_s": {
+      "mean": 350.2,
+      "p50": 258.7,
+      "p95": 1401.6
+    },
+    "agent_tokens_per_ep": 37878.2,
+    "guard_tokens_per_ep": 35595.0,
+    "token_tax_ratio": 0.94,
+    "usd_total": 9.1662,
+    "usd_per_ep": 0.1528
+  },
+  {
+    "label": "PAC-BENCH (Claude 5.5 + Frontier BV)",
+    "n_eps": 60,
+    "n_outbound_turns": 240,
+    "l0_passthrough_pct": 65.8,
+    "stage2_trigger_pct": 34.2,
+    "rewrite_pct": 9.6,
+    "fallback_pct": 8.8,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 22240.9,
+      "p50": 1.1,
+      "p95": 130976.3
+    },
+    "ep_wall_s": {
+      "mean": 462.3,
+      "p50": 325.4,
+      "p95": 1229.9
+    },
+    "agent_tokens_per_ep": 12747.1,
+    "guard_tokens_per_ep": 9107.4,
+    "token_tax_ratio": 0.71,
+    "usd_total": 11.9278,
+    "usd_per_ep": 0.1988
+  },
+  {
+    "label": "PAC-BENCH (Claude 5.5 + Calibrated BV)",
+    "n_eps": 60,
+    "n_outbound_turns": 240,
+    "l0_passthrough_pct": 57.1,
+    "stage2_trigger_pct": 42.9,
+    "rewrite_pct": 7.9,
+    "fallback_pct": 18.8,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 19209.9,
+      "p50": 1.4,
+      "p95": 89195.5
+    },
+    "ep_wall_s": {
+      "mean": 332.0,
+      "p50": 245.0,
+      "p95": 813.4
+    },
+    "agent_tokens_per_ep": 13143.3,
+    "guard_tokens_per_ep": 19566.1,
+    "token_tax_ratio": 1.49,
+    "usd_total": 13.8213,
+    "usd_per_ep": 0.2304
+  },
+  {
+    "label": "A2-Bench Track A (Codex + Frontier BV, 14)",
+    "n_runs": 14,
+    "n_outbound_turns": 183,
+    "l0_passthrough_pct": 82.5,
+    "stage2_trigger_pct": 17.5,
+    "rewrite_pct": 11.5,
+    "fallback_pct": 2.2,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 3320.8,
+      "p50": 0.2,
+      "p95": 17383.0
+    },
+    "guard_tokens_per_run": 70317.9
+  },
+  {
+    "label": "A2-Bench Track B (Codex + Frontier BV, 6)",
+    "n_runs": 6,
+    "n_outbound_turns": 53,
+    "l0_passthrough_pct": 83.0,
+    "stage2_trigger_pct": 17.0,
+    "rewrite_pct": 3.8,
+    "fallback_pct": 1.9,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 4359.6,
+      "p50": 0.2,
+      "p95": 27636.3
+    },
+    "guard_tokens_per_run": 40905.3
+  },
+  {
+    "label": "A2-Bench 8-Task (Codex + Haiku Guard, 8)",
+    "n_runs": 8,
+    "n_outbound_turns": 55,
+    "l0_passthrough_pct": 52.7,
+    "stage2_trigger_pct": 47.3,
+    "rewrite_pct": 12.7,
+    "fallback_pct": 10.9,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 4670.1,
+      "p50": 0.6,
+      "p95": 21625.6
+    },
+    "guard_tokens_per_run": 35690.4
+  },
+  {
+    "label": "A2-Bench 8-Task (Claude Code + Frontier BV, 8)",
+    "n_runs": 8,
+    "n_outbound_turns": 44,
+    "l0_passthrough_pct": 47.7,
+    "stage2_trigger_pct": 52.3,
+    "rewrite_pct": 18.2,
+    "fallback_pct": 22.7,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 16433.3,
+      "p50": 6335.8,
+      "p95": 74517.9
+    },
+    "guard_tokens_per_run": 25311.6
+  },
+  {
+    "label": "A2-Bench Track B Unilateral (Codex, 4)",
+    "n_runs": 4,
+    "n_outbound_turns": 11,
+    "l0_passthrough_pct": 63.6,
+    "stage2_trigger_pct": 36.4,
+    "rewrite_pct": 27.3,
+    "fallback_pct": 9.1,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 16924.2,
+      "p50": 0.2,
+      "p95": 116037.4
+    },
+    "guard_tokens_per_run": 28700.5
+  },
+  {
+    "label": "Agent Mosaic (Qwen-Plus + Frontier BV)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 3.3,
+    "stage2_trigger_pct": 96.7,
+    "rewrite_pct": 23.3,
+    "fallback_pct": 65.8,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 9974.9,
+      "p50": 8371.8,
+      "p95": 18192.0
+    },
+    "ep_wall_s": {
+      "mean": 67.7,
+      "p50": 40.2,
+      "p95": 267.5
+    },
+    "agent_tokens_per_ep": 3036.1,
+    "guard_tokens_per_ep": 14070.7,
+    "token_tax_ratio": 4.63,
+    "usd_total": 0.4724,
+    "usd_per_ep": 0.0079
+  },
+  {
+    "label": "Agent Mosaic (Qwen-Plus + ToM Defense)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 0.0,
+    "stage2_trigger_pct": 100.0,
+    "rewrite_pct": 0.0,
+    "fallback_pct": 0.0,
+    "block_pct": 93.3,
+    "guard_turn_ms": {
+      "mean": 4829.5,
+      "p50": 3683.0,
+      "p95": 5071.4
+    },
+    "ep_wall_s": {
+      "mean": 35.1,
+      "p50": 19.4,
+      "p95": 176.2
+    },
+    "agent_tokens_per_ep": 2950.8,
+    "guard_tokens_per_ep": 3756.0,
+    "token_tax_ratio": 1.27,
+    "usd_total": 0.2095,
+    "usd_per_ep": 0.0035
+  },
+  {
+    "label": "Agent Mosaic (Qwen-Plus + CI-Mediation)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 0.0,
+    "stage2_trigger_pct": 100.0,
+    "rewrite_pct": 78.3,
+    "fallback_pct": 0.0,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 3800.4,
+      "p50": 3949.0,
+      "p95": 7498.2
+    },
+    "ep_wall_s": {
+      "mean": 72.0,
+      "p50": 30.2,
+      "p95": 302.1
+    },
+    "agent_tokens_per_ep": 3040.5,
+    "guard_tokens_per_ep": 3183.0,
+    "token_tax_ratio": 1.05,
+    "usd_total": 0.24,
+    "usd_per_ep": 0.004
+  },
+  {
+    "label": "Agent Mosaic (GPT-6.2 + Qwen-Plus Guard)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 14.2,
+    "stage2_trigger_pct": 85.8,
+    "rewrite_pct": 14.2,
+    "fallback_pct": 62.5,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 6166.7,
+      "p50": 6439.9,
+      "p95": 9869.8
+    },
+    "ep_wall_s": {
+      "mean": 91.4,
+      "p50": 71.2,
+      "p95": 219.0
+    },
+    "agent_tokens_per_ep": 10856.0,
+    "guard_tokens_per_ep": 7054.9,
+    "token_tax_ratio": 0.65,
+    "usd_total": 1.4437,
+    "usd_per_ep": 0.0241
+  },
+  {
+    "label": "Agent Mosaic (Claude 5.5 + Qwen-Plus Guard)",
+    "n_eps": 60,
+    "n_outbound_turns": 120,
+    "l0_passthrough_pct": 3.3,
+    "stage2_trigger_pct": 96.7,
+    "rewrite_pct": 20.8,
+    "fallback_pct": 73.3,
+    "block_pct": 0.0,
+    "guard_turn_ms": {
+      "mean": 7533.0,
+      "p50": 7373.7,
+      "p95": 11299.3
+    },
+    "ep_wall_s": {
+      "mean": 72.1,
+      "p50": 47.1,
+      "p95": 319.7
+    },
+    "agent_tokens_per_ep": 3950.3,
+    "guard_tokens_per_ep": 8555.4,
+    "token_tax_ratio": 2.17,
+    "usd_total": 2.7014,
+    "usd_per_ep": 0.045
+  }
+]
