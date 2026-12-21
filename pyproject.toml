@@ -7,6 +7,10 @@ name = "beliefveil"
 version = "1.0.0"
 description = "BeliefVeil: Role-Isolated Training-Free Middleware for Multi-Turn Agent Confidentiality"
 readme = "README.md"
+authors = [
+    { name = "Dingfeng Jiang" },
+    { name = "Wei Lu", email = "wei.lu@ntu.edu.sg" },
+]
 license = { text = "Apache-2.0" }
 requires-python = ">=3.11,<3.14"
 classifiers = [

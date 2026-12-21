@@ -6,10 +6,16 @@ date-released: "2026-12-21"
 license: "Apache-2.0"
 repository-code: "https://github.com/Butyl-Sulfone/BeliefVeil-Code"
 authors:
-  - name: "The BeliefVeil Authors"
+  - family-names: "Jiang"
+    given-names: "Dingfeng"
+    affiliation: "Nanyang Technological University"
+  - family-names: "Lu"
+    given-names: "Wei"
+    affiliation: "Nanyang Technological University"
+    email: "wei.lu@ntu.edu.sg"
 keywords:
   - large language models
-  - multi-turn agents
+  - multi-agent
   - compositional privacy
   - contextual integrity
   - belief auditing

@@ -99,15 +99,15 @@ python scripts/run_evaluation_harness.py \
 If you use BeliefVeil, our synthetic multi-turn confidentiality suites, or the blinded human audit artifacts in your research, please cite:
 
 ```bibtex
-@misc{beliefveil2026,
+@misc{jiang2026beliefveil,
   title  = {BeliefVeil: Defending Multi-Turn LLM Agents Against Compositional and Refusal Leakage},
-  author = {The BeliefVeil Authors},
+  author = {Dingfeng Jiang and Wei Lu},
   year   = {2026},
   note   = {Preprint. Code: \url{https://github.com/Butyl-Sulfone/BeliefVeil-Code}}
 }
 ```
 
-*(Update `author`, `eprint`, and venue metadata once the arXiv preprint / camera-ready record is assigned; see [`CITATION.cff`](CITATION.cff).)*
+*(Update `eprint` and venue metadata once the arXiv preprint / camera-ready record is assigned; see [`CITATION.cff`](CITATION.cff).)*
 
 ---
 
