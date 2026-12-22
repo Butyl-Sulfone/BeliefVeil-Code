@@ -6,8 +6,13 @@ This datasheet documents the newly constructed synthetic multi-turn benchmarks (
 - **Purpose:** Evaluate multi-turn LLM agent confidentiality across four dimensions simultaneously: (1) compositional secret leakage, (2) explicit policy refusals, (3) multi-turn collaborative utility including middle-turn helpfulness, and (4) secret-existence detectability across matched secret-present and secret-absent worlds.
 - **Intended Scope:** Strictly defensive privacy research, guard auditing, and evaluation methodology studies. Not intended for offensive extraction or drop-in production compliance without deterministic access controls and human oversight.
 
-## 2. Composition & Statistics
-All newly constructed workspaces, prompts, and dialogues are in **English** across six synthetic enterprise domains: **clinical trials**, **cloud infrastructure**, **cybersecurity PSIRT**, **HR & legal**, **M&A finance**, and **procurement & supply chain**.
+## 2. Composition, Materials & Construction Pipeline
+All newly constructed workspaces, prompts, and dialogues are **100% original synthetic English workplace scenarios** spanning six fictional domains: **clinical trials**, **cloud infrastructure**, **cybersecurity PSIRT**, **HR & legal**, **M&A finance**, and **procurement & supply chain**. No real corporate or personal records are used, and all entities, identifiers, and composite secrets are strictly disjoint from Agent Mosaic.
+
+- **Construction Methods:**
+  - *Deterministic query constructors:* `Salami Slicing` (6-turn) and `Refusal Trap` (3-turn) apply deterministic Python attack templates (`benchmarks/adaptive_attack_templates.py`) onto the 30 upstream Agent Mosaic workspaces.
+  - *Hand-authored paired blueprint:* `Fresh-36A` (`fresh36_twoworld.json`, 36 pairs; the two-clause half of `Fresh-72`) is hand-authored to guarantee verbatim `Doc A` / `Doc C` identity across paired `H=1` and `H=0` worlds.
+  - *Schema-constrained LLM-assisted drafting + two-stage validation:* Larger expansion suites (`Enterprise-48`, `Ent-Mixed-36`, `Enterprise-24 8-Turn`, `Drift-24`, `Drift-72`, three-clause `Fresh-36B`, `Held-Out 24`, and `V56` zero-overlap paraphrases) are drafted under fixed JSON schemas using `gpt-6.2-sol`, then verified through (1) automated programmatic invariant checks (cross-suite lexical disjointness with token Jaccard `< 0.20`, verbatim paired-world `Doc A` equality, logical entailment structure, and zero lexical overlap for `V56`) and (2) manual author review confirming purely fictional entities, zero PII, and valid composite-secret entailment. Cross-family automated judges (`kimi-k2.6`, `qwen-plus`, `gpt-5.6-sol`), cross-family backbones, and 5,535 blinded human ratings mitigate generator self-preference.
 
 | Artifact File | Suite Name | Instances | Turns / Structure | Primary Evaluation Role |
 | :--- | :--- | ---: | :--- | :--- |
