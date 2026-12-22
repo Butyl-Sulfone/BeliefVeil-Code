@@ -52,11 +52,11 @@
     "provenance": {
       "exp37_judge_cache": "[scrubbed-log-path]",
       "wave5_keys": [
-        "human_eval/wave5/PRIVATE_KEYS_DO_NOT_SHARE/key_pack2A_ent48_main.json",
-        "human_eval/wave5/PRIVATE_KEYS_DO_NOT_SHARE/key_pack2B_ent48_main.json"
+        "human_eval/keys/wave5/key_pack2A_ent48_main.json",
+        "human_eval/keys/wave5/key_pack2B_ent48_main.json"
       ],
-      "wave5_human_dir": "<REDACTED_HOME>/Workspace/human5",
-      "wave5_builder_script": "./scripts/build_human_eval_v5_kit.py",
+      "wave5_human_dir": "human_eval/annotations/wave5",
+      "wave5_builder_script": "[offline-wave5-kit-builder]",
       "raters": [
         "G01",
         "G02",

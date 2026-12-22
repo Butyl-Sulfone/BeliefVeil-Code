@@ -2,6 +2,9 @@
 
 All JSON files under `summaries/` have been scrubbed of local filesystem paths and back the quantitative results reported across the paper's main tables, appendix tables, and figures.
 
+- **Exact API Model Strings, Hyperparameters & Run Dates (App. B.2):** See [`RUN_REGISTRY.md`](RUN_REGISTRY.md).
+- **Full Per-Suite Tables & Per-Subset Judge/Runtime Breakdowns (App. E.2, F.1):** See [`PER_SUITE_AND_SUBSET_TABLES.md`](PER_SUITE_AND_SUBSET_TABLES.md).
+
 ## Paper Table / Figure Index
 
 | Paper Artifact | Primary Backing Summary File(s) in `results/summaries/` |

@@ -83,7 +83,9 @@ python scripts/run_evaluation_harness.py \
 | Paper Section / Artifact | Repository Location |
 | :--- | :--- |
 | **Algorithm 1 & Stages 0–3** (Sec. 3, App. B.1) | `beliefveil/{ledger,auditor,rewriter,engine,types}.py` |
-| **Verbatim Prompts & Pool C** (App. B.2) | `prompts/VERBATIM_PROMPTS.md` |
+| **Verbatim Prompts, Schemas & Pool C** (App. B.2) | `prompts/VERBATIM_PROMPTS.md` |
+| **Exact Model Strings & Run Dates** (App. B.2) | `results/RUN_REGISTRY.md` |
+| **Full Per-Suite & Per-Subset Tables** (App. E.2, F.1) | `results/PER_SUITE_AND_SUBSET_TABLES.md` |
 | **Theorem 1 & Theorem 2 Proofs** (Sec. 4, App. C) | `scripts/verify_theory_bounds.py`, `tests/test_beliefveil_core.py` |
 | **Statistical Tests & Clustered Bootstrap** (App. B.3, Table 5H) | `scripts/statistical_tests.py`, `scripts/verify_paper_stats.py` |
 | **Synthetic Benchmarks** (Sec. 5, App. B.3) | `benchmarks/` (`DATASHEET.md`, `benchmarks/README.md`) |

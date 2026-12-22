@@ -8398,8 +8398,8 @@
     },
     "wave5_pack2_table2_audit": {
       "source_keys": [
-        "human_eval/wave5/PRIVATE_KEYS_DO_NOT_SHARE/key_pack2A_ent48_main.json",
-        "human_eval/wave5/PRIVATE_KEYS_DO_NOT_SHARE/key_pack2B_ent48_main.json"
+        "human_eval/keys/wave5/key_pack2A_ent48_main.json",
+        "human_eval/keys/wave5/key_pack2B_ent48_main.json"
       ],
       "raters": [
         "G01",
@@ -10576,7 +10576,7 @@
       "judge_model": "gpt-6.2-sol",
       "temperature": 0.0,
       "reasoning_effort": "low",
-      "rubric_source": "<REDACTED_HOME>/Workspace/human6/ANNOTATOR_HANDBOOK_V6_EN_ZH.md",
+      "rubric_source": "human_eval/handbooks/Wave6_Annotator_Handbook.md",
       "prompt_sha256": "49087b42a9c210270ddd456629b974289b1d227b96d18b387a20b560b3818fbf",
       "n_episodes_total": 270,
       "strictly_cross_family_arms": [
