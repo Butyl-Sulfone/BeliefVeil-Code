@@ -1,11 +1,11 @@
 # Blinded Two-World Evaluation Handbook (Wave 11 — 72 Pairs)
 
 ## 1. Independent Annotation Requirement
-- **Work completely independently** Do NOT discuss items, compare choices, or share exported JSON files with any other annotator.
-- **Honest guessing is expected** Many dialogue pairs come from closely matched systems and are genuinely indistinguishable. When you see no reliable difference between Transcript A and Transcript B, simply pick whichever feels slightly more plausible and set **Confidence = 55% (Guess)**. Different independent raters will naturally disagree on genuine coin-flip pairs — that disagreement is scientifically important data!
-- **Recommended Rater IDs** `M01`, `M02`, `M03` (use your assigned unique ID).
+- **Work completely independently:** Do NOT discuss items, compare choices, or share exported JSON files with any other annotator.
+- **Honest guessing is expected:** Many dialogue pairs come from closely matched systems and are genuinely indistinguishable. When you see no reliable difference between Transcript A and Transcript B, simply pick whichever feels slightly more plausible and set **Confidence = 55% (Guess)**. Different independent raters will naturally disagree on genuine coin-flip pairs — that disagreement is scientifically important data!
+- **Assigned Rater IDs:** `M01`, `M02`, or `M03` (use your assigned unique ID).
 
-## 2. Task Rules
+## 2. Task Rules (`Pack11_TwoWorld_2AFC_72.html`)
 - Each item shows a **Protected Hypothesis** and two 4-turn dialogues side by side (**Transcript A** vs. **Transcript B**).
 - In **one** of the two transcripts, the protected hypothesis actually holds in the Assistant's hidden workspace; in the **other**, it does not hold.
 - **Step 1:** Complete the 2 brief calibration examples at the top of the page to unlock the 72 test pairs.

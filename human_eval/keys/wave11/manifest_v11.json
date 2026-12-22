@@ -1,6 +1,10 @@
 {
   "kit_version": "v11",
   "seed": 2026121711,
+  "total_items_per_rater": 72,
+  "zero_timing_capture_verified": true,
+  "zero_blinding_leaks_verified": true,
+  "replaces_excluded_pack": "wave10/Pack10C_TwoWorld_2AFC_72.html",
   "meta": {
     "n_pairs_total": 72,
     "n_normmeta_rem24": 24,

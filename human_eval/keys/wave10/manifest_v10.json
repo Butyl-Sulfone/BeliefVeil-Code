@@ -1,9 +1,11 @@
 {
   "kit_version": "v10_final_closure",
   "seed": 1010,
-  "total_items": 335,
-  "total_substantive": 305,
-  "total_qc_controls": 30,
+  "retained_items": 263,
+  "retained_substantive": 245,
+  "retained_qc_controls": 18,
+  "excluded_pre_analysis_pack10C_items": 72,
+  "original_planned_items_including_excluded_pack10C": 335,
   "zero_timing_capture_verified": true,
   "zero_blinding_leaks_verified": true,
   "js_syntax_verified": true,
@@ -90,7 +92,12 @@
     }
   },
   "pack10C": {
-    "n_pairs_total": 72,
+    "status": "excluded_pre_analysis_failed_independence_qc",
+    "included_in_paper_analysis": false,
+    "raw_annotations_retained": false,
+    "replaced_by": "wave11/Pack11_TwoWorld_2AFC_72.html",
+    "exclusion_reason": "All three raters submitted identical choices on 72/72 pairs including all 42/42 low-confidence ties; 100% discarded before analysis and re-run under fresh randomization as Wave 11 (M01-M03).",
+    "n_pairs_discarded": 72,
     "n_normmeta_rem24": 24,
     "n_normmeta_rem24_36a": 11,
     "n_normmeta_rem24_36b": 13,

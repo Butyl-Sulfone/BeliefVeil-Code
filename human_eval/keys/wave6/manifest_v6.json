@@ -5,6 +5,8 @@
   "zero_timing_capture_verified": true,
   "core_items_per_rater": 136,
   "full_items_per_rater": 214,
+  "total_items_per_rater": 214,
+  "note_pack6C_filename": "Pack6C_Optional_Ent48_Stonewall_72.html contains 78 items total (72 substantive paired dialogues + 6 embedded QC anchors).",
   "packs": {
     "key_pack6A_drift72_pi.json": {
       "n_items": 80,
