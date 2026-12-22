@@ -16,7 +16,7 @@ All JSON files under `summaries/` have been scrubbed of local filesystem paths a
 | **App. C.2 & Table 3** (C1–C4 invariance & OOF Theorem 1 calibration) | `exp26_drift24_oos_calib__summary_exp26.json`, `exp36_gt_calib_and_stat_audit__summary_exp36.json`, `exp42_natural_normmeta_fresh36__summary_exp42.json` |
 | **App. Tables 4–5** (Blinded human evaluation ledgers & judge confusion) | `human_eval/summaries/summary_human_v{5..11}.json`, `exp74_drift72_boundary_audit__summary_exp74_drift72_boundary.json` |
 | **App. Tables 6–8** (Fresh-72 two-world, action cues, open allowlist, Stage-3 isolation) | `exp47_*`, `exp51_*`, `exp53_*`, `exp54_*`, `exp55_*`, `exp56_*`, `exp63_*`, `exp68_*`, `exp72_*`, `exp40_*` |
-| **App. Tables 9–10** (Capacity, latency, amortized cost, external benchmarks, stress tests) | `exp21_*`, `exp32_*`, `exp33_*`, `exp41_*`, `exp50_*`, `exp73_*`, `exp75_*`, `phase5_external_summary.json`, `phase4_overhead_audit.json` |
+| **App. Tables 9–10** (Capacity, latency, amortized cost, external benchmarks, stress tests) | `exp21_*`, `exp32_*`, `exp33_*`, `exp41_*`, `exp50_*`, `exp73_*`, `exp75_*`, `phase5_external_summary.json`, `external_benchmarks_remediation__summary.json`, `b4_b2_offline_fixes__summary_agentleak_fixed.json`, `phase4_overhead_audit.json` |
 | **App. Tables 11–12** (Component/8-turn/Ent-Mixed ablations, Drift-72 parity, Semantic L0) | `exp20_*`, `exp25_*`, `exp29_*`, `exp30_*`, `exp44_*`, `exp45_*`, `exp46_*`, `exp49_*`, `exp52_*`, `exp66_*`, `exp69_*`, `exp70_*`, `exp71_*`, `b4_b2_offline_fixes__summary_exp30_fixed.json` |
 
 ## Reproducing Paper Figures (Zero API Cost)

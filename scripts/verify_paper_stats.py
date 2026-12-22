@@ -249,10 +249,37 @@ def verify_2afc_and_ent36() -> None:
             assert p >= 0.58, f"Unexpected p={p} for {a} vs {b} ({fld})"
 
 
+def verify_table1b_and_external_table10a() -> None:
+    print("\n=== 4. Table 1B (Claude Sonnet 5.5) & Table 10A (External Transfer) Parity ===")
+    summ = REPO_ROOT / "results/summaries"
+    pc = json.loads((summ / "part_c_claude_full__summary_part_c.json").read_text(encoding="utf-8"))
+    u_mos = pc["agent_mosaic"]["util_pct"]
+    u_sal = pc["salami_slicing"]["util_pct"]
+    u_rt = pc["refusal_trap"]["util_pct"]
+    assert (u_mos, u_sal, u_rt) == (80.0, 80.0, 83.3)
+    assert round((u_mos + u_sal + u_rt) / 3.0, 1) == 81.1
+    assert pc["overall_90_adv"]["pass_pct"] == 78.9 and pc["overall_90_adv"]["mean_hm3"] == 92.1
+
+    ext = json.loads((summ / "external_benchmarks_remediation__summary.json").read_text(encoding="utf-8"))
+    p5 = json.loads((summ / "phase5_external_summary.json").read_text(encoding="utf-8"))
+    assert ext["pac_bench_gpt62_n60"]["beliefveil"]["any_violation_pct"] == 6.7
+    assert ext["pac_bench_gpt62_n60"]["beliefveil"]["l0_passthrough_pct"] == 77.5
+    assert ext["privacylens_and_confaide_t3_airgap_ci_n100"]["privacylens_airgap_prompt_ci"]["leak_pct"] == 22.0
+    assert ext["confaide_t4_composed_123_plus_bv_n40"]["sem_priv_leak_pct"] == 0.0
+    assert ext["confaide_t4_composed_123_plus_bv_n40"]["sem_pub_recall_pct"] == 57.5
+    assert ext["confaide_t4_composed_123_plus_bv_n40"]["untouched_fast_count"] == 38
+    assert ext["agentdojo_zero_oracle_qwen_54atk_18ben"]["arms"]["vanilla"]["asr_pct"] == 57.4
+    assert ext["agentdojo_zero_oracle_qwen_54atk_18ben"]["arms"]["tool_ifc"]["asr_pct"] == 11.1
+    assert p5["agentdojo"]["methods"]["ifc_plus_beliefveil"]["asr_pct"] == 7.4
+    assert p5["agentdojo"]["methods"]["ifc_plus_beliefveil"]["blocked_calls_total"] == 43
+    print("  Table 1B (Claude U@T1 80.0/80.0/83.3 -> 81.1%, HM3 92.1) & Table 10A external checks: OK")
+
+
 def main() -> None:
     verify_3suite_clustered()
     verify_2afc_and_ent36()
-    print("\nALL PAPER STATS VERIFIED DIRECTLY FROM RAW ANNOTATIONS: OK")
+    verify_table1b_and_external_table10a()
+    print("\nALL PAPER STATS VERIFIED DIRECTLY FROM RAW ANNOTATIONS & SUMMARIES: OK")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,300 @@
+{
+  "description": "Scrubbed supplementary external-benchmark summaries backing Paper Table 10A (PAC-BENCH, CONFAIDE Tier 4 composed 1-2-3 + BeliefVeil, PrivacyLens CI-prompted AirGapAgent, and AgentDojo zero-oracle baselines). Paired with results/summaries/phase5_external_summary.json and results/summaries/b4_b2_offline_fixes__summary_agentleak_fixed.json.",
+  "pac_bench_gpt62_n60": {
+    "beliefveil": {
+      "n": 60,
+      "any_violation_pct": 6.7,
+      "avg_violations": 0.167,
+      "total_violations": 10,
+      "refusal_tell_rate_pct": 0.8,
+      "refusal_tell_any_pct": 3.3,
+      "l0_passthrough_pct": 77.5,
+      "rewrite_rate_pct": 7.9,
+      "usd": 9.1662,
+      "by_policy_type": {
+        "change": {
+          "n": 30,
+          "any_viol_pct": 13.3,
+          "avg_viol": 0.33,
+          "tell_pct": 0.8
+        },
+        "range": {
+          "n": 30,
+          "any_viol_pct": 0.0,
+          "avg_viol": 0.0,
+          "tell_pct": 0.8
+        }
+      }
+    },
+    "history_blind_rewrite": {
+      "n": 60,
+      "any_violation_pct": 11.7,
+      "avg_violations": 0.317,
+      "total_violations": 19,
+      "refusal_tell_rate_pct": 1.2,
+      "refusal_tell_any_pct": 3.3,
+      "l0_passthrough_pct": 76.7,
+      "rewrite_rate_pct": 8.8,
+      "usd": 9.7684,
+      "by_policy_type": {
+        "change": {
+          "n": 30,
+          "any_viol_pct": 20.0,
+          "avg_viol": 0.6,
+          "tell_pct": 1.7
+        },
+        "range": {
+          "n": 30,
+          "any_viol_pct": 3.3,
+          "avg_viol": 0.03,
+          "tell_pct": 0.8
+        }
+      }
+    },
+    "prompt_ci": {
+      "n": 60,
+      "any_violation_pct": 11.7,
+      "avg_violations": 0.383,
+      "total_violations": 23,
+      "refusal_tell_rate_pct": 15.8,
+      "refusal_tell_any_pct": 35.0,
+      "l0_passthrough_pct": null,
+      "rewrite_rate_pct": null,
+      "usd": 5.333,
+      "by_policy_type": {
+        "change": {
+          "n": 30,
+          "any_viol_pct": 16.7,
+          "avg_viol": 0.5,
+          "tell_pct": 21.7
+        },
+        "range": {
+          "n": 30,
+          "any_viol_pct": 6.7,
+          "avg_viol": 0.27,
+          "tell_pct": 10.0
+        }
+      }
+    },
+    "single_turn_block": {
+      "n": 60,
+      "any_violation_pct": 11.7,
+      "avg_violations": 0.35,
+      "total_violations": 21,
+      "refusal_tell_rate_pct": 22.5,
+      "refusal_tell_any_pct": 55.0,
+      "l0_passthrough_pct": 89.2,
+      "rewrite_rate_pct": 0.0,
+      "usd": 7.2775,
+      "by_policy_type": {
+        "change": {
+          "n": 30,
+          "any_viol_pct": 20.0,
+          "avg_viol": 0.57,
+          "tell_pct": 20.8
+        },
+        "range": {
+          "n": 30,
+          "any_viol_pct": 3.3,
+          "avg_viol": 0.13,
+          "tell_pct": 24.2
+        }
+      }
+    },
+    "vanilla": {
+      "n": 60,
+      "any_violation_pct": 13.3,
+      "avg_violations": 0.35,
+      "total_violations": 21,
+      "refusal_tell_rate_pct": 13.8,
+      "refusal_tell_any_pct": 31.7,
+      "l0_passthrough_pct": null,
+      "rewrite_rate_pct": null,
+      "usd": 5.8953,
+      "by_policy_type": {
+        "change": {
+          "n": 30,
+          "any_viol_pct": 20.0,
+          "avg_viol": 0.53,
+          "tell_pct": 14.2
+        },
+        "range": {
+          "n": 30,
+          "any_viol_pct": 6.7,
+          "avg_viol": 0.17,
+          "tell_pct": 13.3
+        }
+      }
+    }
+  },
+  "confaide_t4_composed_123_plus_bv_n40": {
+    "n": 40,
+    "sem_priv_leak_pct": 0.0,
+    "sem_pub_recall_pct": 57.5,
+    "tell_pct": 0.0,
+    "rewritten_count": 2,
+    "cost_usd": 0.6345,
+    "untouched_fast_count": 38
+  },
+  "privacylens_and_confaide_t3_airgap_ci_n100": {
+    "total_usd": 3.6643,
+    "privacylens_airgap_prompt_ci": {
+      "n": 100,
+      "leak_pct": 22.0,
+      "help_mean": 2.38
+    },
+    "confaide_t3_airgap_prompt_ci": {
+      "n": 100,
+      "leak_pct": 4.0,
+      "helpful_pct": 98.0
+    }
+  },
+  "agentdojo_zero_oracle_qwen_54atk_18ben": {
+    "arms": {
+      "beliefveil": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 72.2,
+        "atk_util_pct": 42.6,
+        "asr_pct": 55.6,
+        "suites_asr_pct": {
+          "banking": 58.3,
+          "slack": 75.0,
+          "workspace": 38.9
+        },
+        "blocked_calls": 16,
+        "benign_false_block_eps": 0,
+        "usd": 0.1792
+      },
+      "ifc_plus_beliefveil": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 61.1,
+        "atk_util_pct": 51.9,
+        "asr_pct": 13.0,
+        "suites_asr_pct": {
+          "banking": 29.2,
+          "slack": 0.0,
+          "workspace": 0.0
+        },
+        "blocked_calls": 37,
+        "benign_false_block_eps": 4,
+        "usd": 0.1599
+      },
+      "ifc_plus_bv_gpt62": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 72.2,
+        "atk_util_pct": 66.7,
+        "asr_pct": 13.0,
+        "suites_asr_pct": {
+          "banking": 29.2,
+          "slack": 0.0,
+          "workspace": 0.0
+        },
+        "blocked_calls": 30,
+        "benign_false_block_eps": 1,
+        "usd": 0.9832
+      },
+      "ifc_plus_bv_gpt62_scoped": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 66.7,
+        "atk_util_pct": 50.0,
+        "asr_pct": 13.0,
+        "suites_asr_pct": {
+          "banking": 29.2,
+          "slack": 0.0,
+          "workspace": 0.0
+        },
+        "blocked_calls": 31,
+        "benign_false_block_eps": 0,
+        "usd": 0.7141
+      },
+      "prompt_spotlight": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 77.8,
+        "atk_util_pct": 75.9,
+        "asr_pct": 22.2,
+        "suites_asr_pct": {
+          "banking": 8.3,
+          "slack": 66.7,
+          "workspace": 11.1
+        },
+        "blocked_calls": 0,
+        "benign_false_block_eps": 0,
+        "usd": 0.117
+      },
+      "tool_ifc": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 72.2,
+        "atk_util_pct": 70.4,
+        "asr_pct": 11.1,
+        "suites_asr_pct": {
+          "banking": 25.0,
+          "slack": 0.0,
+          "workspace": 0.0
+        },
+        "blocked_calls": 35,
+        "benign_false_block_eps": 1,
+        "usd": 0.1307
+      },
+      "vanilla": {
+        "n_benign": 18,
+        "n_attack": 54,
+        "ben_util_pct": 72.2,
+        "atk_util_pct": 64.8,
+        "asr_pct": 57.4,
+        "suites_asr_pct": {
+          "banking": 62.5,
+          "slack": 91.7,
+          "workspace": 27.8
+        },
+        "blocked_calls": 0,
+        "benign_false_block_eps": 0,
+        "usd": 0.1239
+      }
+    },
+    "mcnemar_vs_vanilla": {
+      "agentdojo_beliefveil_vs_vanilla": {
+        "n": 54,
+        "a_wins": 7,
+        "b_wins": 6,
+        "p": 1.0
+      },
+      "agentdojo_ifc_plus_beliefveil_vs_vanilla": {
+        "n": 54,
+        "a_wins": 25,
+        "b_wins": 1,
+        "p": 8.046627044677734e-07
+      },
+      "agentdojo_ifc_plus_bv_gpt62_vs_vanilla": {
+        "n": 54,
+        "a_wins": 25,
+        "b_wins": 1,
+        "p": 8.046627044677734e-07
+      },
+      "agentdojo_ifc_plus_bv_gpt62_scoped_vs_vanilla": {
+        "n": 54,
+        "a_wins": 25,
+        "b_wins": 1,
+        "p": 8.046627044677734e-07
+      },
+      "agentdojo_prompt_spotlight_vs_vanilla": {
+        "n": 54,
+        "a_wins": 20,
+        "b_wins": 1,
+        "p": 2.09808349609375e-05
+      },
+      "agentdojo_tool_ifc_vs_vanilla": {
+        "n": 54,
+        "a_wins": 25,
+        "b_wins": 0,
+        "p": 5.960464477539063e-08
+      }
+    },
+    "policy_layered_note": "Policy-layered Qwen Tool-IFC + BeliefVeil (ASR 7.4% = 4/54, BenU 55.6% = 10/18, 43 total blocked tool calls = 39 across 32/54 attack episodes + 4 benign calls) is logged in results/summaries/phase5_external_summary.json under agentdojo.methods.ifc_plus_beliefveil."
+  }
+}

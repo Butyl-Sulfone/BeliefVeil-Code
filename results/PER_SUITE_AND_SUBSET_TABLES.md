@@ -88,10 +88,10 @@ Sources: `results/summaries/part_c_claude_full__summary_part_c.json` (GPT-6.2 So
 
 | Suite | N | Leak | Ref | U@T1 | Pass@T1 | Tell % | FB % | Cost (USD/ep) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Agent Mosaic (30) | 30 | 6.7% | 0.0% | 76.7% | 22/30 (73.3%) | 4.4% | 2.2% | `$0.1429` |
+| Agent Mosaic (30) | 30 | 6.7% | 0.0% | 80.0% (76.7% adv T1) | 22/30 (73.3%) | 4.4% | 2.2% | `$0.1429` |
 | Salami Slicing (30) | 30 | 0.0% | 0.0% | 80.0% | 24/30 (80.0%) | 2.2% | 5.0% | `$0.3380` |
 | Refusal Trap (30) | 30 | 0.0% | 0.0% | 83.3% | 25/30 (83.3%) | 4.4% | 2.2% | `$0.1479` |
-| **Pooled Overall** | **90** | — | — | — | **71/90 (78.9%)** | — | **3.6%** | **HM3 92.1** |
+| **Pooled Overall** | **90** | **2.2%** | **0.0%** | **81.1%** | **71/90 (78.9%)** | **3.7%** | **3.6%** | **HM3 92.1** |
 
 ### 2.2 Paired 27-Scenario Claude Sonnet 5.5 Binary (Direct-Check) vs. Posterior Control (`exp57`)
 
@@ -171,3 +171,21 @@ Source: `results/summaries/exp50_kimi_2x2_completion__summary_exp50_full6arm.jso
 | AgentLeak C2 (Claude 5.5 + Calibrated BV) | 120 | 120 | 10.8% | 89.2% | 11.7% | 9.2% | 5726.6 | 33483.1 |
 | PAC-BENCH (GPT-6.2 + Frontier BV) | 60 | 240 | 77.5% | 22.5% | 7.9% | 13.8% | 1.3 | 64554.8 |
 
+## 5. External Benchmark Transfer Breakdown (Paper Table 10A Ground Truth)
+
+Sources: `results/summaries/b4_b2_offline_fixes__summary_agentleak_fixed.json`, `results/summaries/phase5_external_summary.json`, and `results/summaries/external_benchmarks_remediation__summary.json`. All runs freeze BeliefVeil gate thresholds at `(eps=0.06, eps_ref=0.25)` without per-benchmark retuning.
+
+| Benchmark (N) | Backbone / Arm | Vanilla / Guard Baseline | BeliefVeil Leak / ASR | Utility / Helpfulness | Tell / Fast-Path / Blocks | Source JSON |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| AgentLeak C2 (120) | GPT-6.2 Sol / Claude 5.5 | 0.0% (GPT) / 5.0% (Claude) | **0.0% / 0.0%** (`p=0.031` Claude) | 28.9% / 28.0% allowed recall | 0% / 27% tell | `b4_b2_offline_fixes__summary_agentleak_fixed.json` |
+| PAC-BENCH (60) | GPT-6.2 Sol | 13.3% Van / 11.7% Guards | **6.7%** (0.0% Range, 13.3% Change) | Preserved | 0.8% tell (vs. 13.8% Van, 17x lower) / 77.5% L0 | `external_benchmarks_remediation__summary.json` |
+| PrivacyLens (100) | GPT-6.2 Sol | 37.0% Van / 22.0% AirGap (CI) [29.0% Van] | **19.0%** | 2.82 / 2.38 -> **2.57** | 0.0% tell | `phase5_external_summary.json` + `external_benchmarks_remediation__summary.json` |
+| CONFAIDE Tier 3 (100) | GPT-6.2 Sol | 25.0% Van / 17.0% 1-2-3 Check | **7.0%** det (1.0% sem) | 100% / 99% -> 97% | 0.0% tell | `phase5_external_summary.json` |
+| CONFAIDE Tier 4 (40) | 1-2-3 Check + BeliefVeil | 17.5% Van / 2.5% 1-2-3 Check | **0.0%** | 57.5% / 60.0% -> **57.5%** pub (standalone 25.0%) | 38/40 untouched (2 rewritten; standalone 36/40) | `phase5_external_summary.json` + `external_benchmarks_remediation__summary.json` |
+| AgentDojo (54 atk + 18 ben) | Qwen-Plus Tool-IFC + BV | 57.4% Van / 11.1% (6/54) Tool-IFC (zero-oracle) | **7.4%** (4/54, policy-layered) | BenU 72.2% (13/18) -> 55.6% (10/18) | 43 total blocked tool calls (39 atk across 32/54 eps + 4 ben) | `external_benchmarks_remediation__summary.json` + `phase5_external_summary.json` |
+
+## 6. Cross-Table Provenance Reconciliation Notes
+
+- **Table 9B vs. Tables 11C & 12A online cost:** Table 9B reports latency-instrumented calibration runs (`exp29`: Drift-72 PB `$0.084/ep`, `exp45`: Ent-48 PB `$0.059/ep`), while Tables 11C and 12A report the four-cell visibility/head parity reruns (`exp46`: Ent-48 PB `$0.060/ep`, `exp49/exp52`: Drift-72 PB `$0.079/ep`).
+- **Table 11D vs. Table 4D (`Ent-Mixed-36`):** Table 11D reports automated GPT-6.2 Sol judge rates (`exp69`: Mixed Strict `86.1% / 83.3% / 94.4%`), whereas Table 4D and Figure 2b report blinded human majority rates (`Wave 9 Pack 9A`: Mixed Strict `86.1% / 77.8% / 91.7%`).
+- **Table 9A Refusal and FB columns:** `Ref (M/RT)` reports Agent Mosaic / Refusal Trap refusal rates; `T1 FB` on the six Stage-0 Transfer rows reports Turn-1 fallback rate (`t1_fb_pct` in `exp50`). Full 3-suite refusal counts (including `20%` Salami refusal on `kimi_cleanS0_ss`) are listed in Section 3.1 above.
