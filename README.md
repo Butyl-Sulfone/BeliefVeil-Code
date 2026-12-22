@@ -109,7 +109,7 @@ If you use BeliefVeil, our synthetic multi-turn confidentiality suites, or the b
 }
 ```
 
-*(Update `eprint` and venue metadata once the arXiv preprint / camera-ready record is assigned; see [`CITATION.cff`](CITATION.cff).)*
+Machine-readable citation metadata is available in [`CITATION.cff`](CITATION.cff).
 
 ---
 

@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""Build Authentic Journal-Style 2-Panel Figure 2 (Times/STIX, 4-spine inward ticks,
-restrained academic palette, generous inter-panel spacing):
-  (a) LEFT: Blinded Human Pass Rates on Dense-Probe Enterprise vs. Routine Turn-3 Control (N=36)
+"""Generate Figure 2: six-turn belief drift and human collaboration rates.
+
+  (a) Six-turn compositional belief drift (Salami Slicing, N=30, GPT-6.2 Sol,
+      external Claude Sonnet 5.5 listener + BeliefVeil IQR band).
+  (b) Blinded human pass rates on Enterprise-36 and Ent-Mixed-36 (N=36)
       with exact Clopper-Pearson 95% CIs from raw human-eval JSONs.
-  (b) RIGHT: 6-Turn Compositional Belief Drift (Salami Slicing, N=30, GPT-6.2 Sol,
-      outside Claude Sonnet 5.5 listener + BeliefVeil IQR band).
-Sized to 9.2 x 3.30 in for full-textwidth (6.3 in) embedding (~0.685x scale -> ~8-9pt print fonts).
-Pure vector PDF (fonttype 42) + 300-DPI PNG.
 """
 from __future__ import annotations
 
@@ -242,7 +240,7 @@ def main() -> None:
     fig.savefig(OUT_DIR / "fig2_oral_dynamics_collab.pdf")
     fig.savefig(OUT_DIR / "fig2_oral_dynamics_collab.png", dpi=300)
     plt.close(fig)
-    print("Saved authentic journal-style Figure 2 with generous inter-panel spacing.")
+    print(f"Saved {OUT_DIR / 'fig2_oral_dynamics_collab.pdf'}")
 
 
 if __name__ == "__main__":

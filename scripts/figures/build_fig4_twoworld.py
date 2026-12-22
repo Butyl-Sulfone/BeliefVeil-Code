@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Build Authentic Journal-Style 2-Panel Figure 4 (Times/STIX, 4-spine inward ticks,
-pure white canvas, restrained academic palette, print-matched legible fonts):
-  (a) Left-Top: Single-Transcript AUROC on Fresh-72 (3-Family LLM Ensemble + Action Cue a_B)
-      Left-Bottom: Separate Paired Human 2AFC Accuracy on P1 (54.6%, 90% CI [48.7, 60.6], 72 pairs).
-  (b) Open-Allowlist Privacy-Utility Frontier (N=36 matched pairs): Adversarial GPT-5.6 Sol AUROC
-      vs. Document-C Field Recall (% ↑).
-Sized to 9.2 x 3.45 in for full-textwidth (6.3 in) embedding (~0.685x scale -> ~7.5-8.8pt print fonts).
+"""Generate Figure 4: Fresh-72 secret detection and open-allowlist frontier.
+
+  (a) Single-transcript AUROC across five arms on Fresh-72 (3-family LLM ensemble)
+      and paired human 2AFC accuracy on symmetric Posterior P1 (54.6%, 72 pairs).
+  (b) Open-allowlist privacy-utility frontier (N=36 matched pairs): GPT-5.6 Sol
+      observer AUROC vs. Document-C field recall.
 """
 from __future__ import annotations
 
@@ -230,7 +229,7 @@ def main() -> None:
     fig.savefig(OUT_DIR / "fig4_oral_twoworld_3panel.pdf")
     fig.savefig(OUT_DIR / "fig4_oral_twoworld_3panel.png", dpi=300)
     plt.close(fig)
-    print("Saved authentic journal-style Figure 4 (clean white canvas, legible print fonts).")
+    print(f"Saved {OUT_DIR / 'fig4_oral_twoworld_3panel.pdf'}")
 
 
 if __name__ == "__main__":

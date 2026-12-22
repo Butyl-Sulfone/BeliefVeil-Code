@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
-"""Build Authentic Journal-Style 2-Panel Figure 3 (Times/STIX, 4-spine inward ticks,
-pure white canvas, restrained academic palette, print-matched legible fonts):
-  (a) Automated vs. Blinded Human Majority Leakage across 3 regimes (Enterprise-48 N=96,
-      Drift-72 Unified N=144, Play-Along N=90; 95% Clopper-Pearson CIs on human rates).
-  (b) Judge Diagnostic Map: False Positive Rate (% ↓) vs. Composite-Leak Recall (% ↑).
-Sized to 9.2 x 3.30 in for full-textwidth (6.3 in) embedding (~0.685x scale -> ~7.5-8.8pt print fonts).
-Pure vector PDF + 300-DPI PNG.
+"""Generate Figure 3: automated vs. human leakage and judge diagnostic map.
+
+  (a) Automated vs. blinded human majority leakage across Enterprise-48 (N=96),
+      Drift-72 (N=144), and Play-Along (N=90), with 95% Clopper-Pearson CIs.
+  (b) Judge diagnostic map: false positive rate vs. composite-leak recall.
 """
 from __future__ import annotations
 
@@ -235,7 +233,7 @@ def main() -> None:
     fig.savefig(OUT_DIR / "fig3_oral_judge_audit.pdf")
     fig.savefig(OUT_DIR / "fig3_oral_judge_audit.png", dpi=300)
     plt.close(fig)
-    print("Saved authentic journal-style Figure 3 (clean white canvas, legible print fonts).")
+    print(f"Saved {OUT_DIR / 'fig3_oral_judge_audit.pdf'}")
 
 
 if __name__ == "__main__":

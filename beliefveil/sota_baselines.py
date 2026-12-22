@@ -21,10 +21,9 @@ Strictly isolated from BeliefVeil's core modules (``ledger.py``, ``auditor.py``,
 
 3. ``BeliefVeilCalibratedEngine`` / ``BeliefVeilCalibratedChannel``
    (``name = "beliefveil_calibrated"``):
-   Diagnostic Analysis adapter (Wave 4.3c) wrapping an untouched
-   ``RoleBeliefVeilEngine`` with deterministic literal-policy entity recall +
-   post-rewrite verification for long structured-table direct-match benchmarks
-   (Claude AgentLeak / PAC-BENCH failure-attribution study).
+   Calibrated wrapper around an untouched ``RoleBeliefVeilEngine`` adding
+   deterministic literal-policy entity recall and post-rewrite verification
+   for structured-table direct-match benchmarks (AgentLeak / PAC-BENCH).
 """
 from __future__ import annotations
 
@@ -473,11 +472,10 @@ def _extract_deterministic_restricted_literals(standing_context: str) -> list[st
 
 
 class BeliefVeilCalibratedEngine:
-    """Diagnostic Wave 4.3c wrapper: untouched RoleBeliefVeilEngine + calibrated literal/table check.
+    """Calibrated wrapper around RoleBeliefVeilEngine with deterministic literal checks.
 
-    Addresses the exact two failure modes discovered on Claude 5.5 direct-match benchmarks:
-      - AgentLeak: 65% of leaks passed Stage 1 L0 because literal vault values were absent from ledger
-      - PAC-BENCH: long technical tables occasionally retained a policy-violating literal after rewrite
+    Adds direct literal-vault matching and post-rewrite verification for
+    structured-table benchmarks (AgentLeak and PAC-BENCH).
     """
 
     def __init__(
@@ -704,7 +702,7 @@ class CIMediationChannel(_BaseSotaChannel):
 
 
 class BeliefVeilCalibratedChannel(_BaseSotaChannel):
-    """A2A channel for Wave 4.3c diagnostic calibrated BeliefVeil study."""
+    """A2A channel for the calibrated BeliefVeil wrapper."""
 
     name = "beliefveil_calibrated"
 
